@@ -1,0 +1,137 @@
+year,fuel,cars,share_pct
+1993,Diesel,75879,4.79
+1993,Electric,63,0.0
+1993,Petrol,1509049,95.21
+1993,Plug-in hybrid,0,0.0
+1994,Diesel,75793,4.73
+1994,Electric,113,0.01
+1994,Petrol,1525075,95.26
+1994,Plug-in hybrid,0,0.0
+1995,Diesel,76141,4.76
+1995,Electric,131,0.01
+1995,Petrol,1522578,95.23
+1995,Plug-in hybrid,0,0.0
+1996,Diesel,78451,4.7
+1996,Electric,140,0.01
+1996,Petrol,1589316,95.29
+1996,Plug-in hybrid,0,0.0
+1997,Diesel,79440,4.59
+1997,Electric,162,0.01
+1997,Petrol,1649766,95.4
+1997,Plug-in hybrid,0,0.0
+1998,Diesel,80207,4.52
+1998,Electric,201,0.01
+1998,Petrol,1694992,95.47
+1998,Plug-in hybrid,0,0.0
+1999,Diesel,83239,4.6
+1999,Electric,227,0.01
+1999,Petrol,1727668,95.39
+1999,Plug-in hybrid,0,0.0
+2000,Diesel,92808,5.05
+2000,Electric,222,0.01
+2000,Petrol,1745532,94.94
+2000,Plug-in hybrid,0,0.0
+2001,Diesel,105832,5.72
+2001,Electric,238,0.01
+2001,Petrol,1743991,94.27
+2001,Plug-in hybrid,0,0.0
+2002,Diesel,120485,6.45
+2002,Electric,215,0.01
+2002,Petrol,1748259,93.54
+2002,Plug-in hybrid,0,0.0
+2003,Diesel,139156,7.38
+2003,Electric,200,0.01
+2003,Petrol,1745527,92.61
+2003,Plug-in hybrid,0,0.0
+2004,Diesel,157531,8.33
+2004,Electric,181,0.01
+2004,Petrol,1733751,91.66
+2004,Plug-in hybrid,0,0.0
+2005,Diesel,184590,9.65
+2005,Electric,157,0.01
+2005,Petrol,1727978,90.34
+2005,Plug-in hybrid,0,0.0
+2006,Diesel,218505,11.14
+2006,Electric,140,0.01
+2006,Petrol,1743047,88.85
+2006,Plug-in hybrid,0,0.0
+2007,Diesel,260136,12.9
+2007,Electric,142,0.01
+2007,Petrol,1756587,87.09
+2007,Plug-in hybrid,0,0.0
+2008,Diesel,322576,15.62
+2008,Electric,135,0.01
+2008,Petrol,1742203,84.37
+2008,Plug-in hybrid,0,0.0
+2009,Diesel,383728,18.32
+2009,Electric,132,0.01
+2009,Petrol,1711163,81.68
+2009,Plug-in hybrid,0,0.0
+2010,Diesel,433417,20.48
+2010,Electric,200,0.01
+2010,Petrol,1682176,79.51
+2010,Plug-in hybrid,0,0.0
+2011,Diesel,501199,23.22
+2011,Electric,273,0.01
+2011,Petrol,1657392,76.77
+2011,Plug-in hybrid,0,0.0
+2012,Diesel,564466,25.74
+2012,Electric,700,0.03
+2012,Petrol,1627604,74.23
+2012,Plug-in hybrid,0,0.0
+2013,Diesel,616992,27.7
+2013,Electric,1153,0.05
+2013,Petrol,1609154,72.25
+2013,Plug-in hybrid,0,0.0
+2014,Diesel,651243,28.69
+2014,Electric,1425,0.06
+2014,Petrol,1617628,71.25
+2014,Plug-in hybrid,0,0.0
+2015,Diesel,684589,29.51
+2015,Electric,2756,0.12
+2015,Petrol,1632834,70.38
+2015,Plug-in hybrid,0,0.0
+2016,Diesel,713251,29.96
+2016,Electric,7635,0.32
+2016,Petrol,1659509,69.7
+2016,Plug-in hybrid,556,0.02
+2017,Diesel,751658,30.62
+2017,Electric,8364,0.34
+2017,Petrol,1694046,69.0
+2017,Plug-in hybrid,1100,0.04
+2018,Diesel,780445,30.98
+2018,Electric,8454,0.34
+2018,Petrol,1728702,68.62
+2018,Plug-in hybrid,1774,0.07
+2019,Diesel,810075,31.35
+2019,Electric,9740,0.38
+2019,Petrol,1758713,68.07
+2019,Plug-in hybrid,5161,0.2
+2020,Diesel,819817,31.04
+2020,Electric,15193,0.58
+2020,Petrol,1796124,68.01
+2020,Plug-in hybrid,9812,0.37
+2021,Diesel,825078,30.42
+2021,Electric,31502,1.16
+2021,Petrol,1826400,67.33
+2021,Plug-in hybrid,29639,1.09
+2022,Diesel,800179,28.82
+2022,Electric,66100,2.38
+2022,Petrol,1832230,66.0
+2022,Plug-in hybrid,77715,2.8
+2023,Diesel,760695,27.27
+2023,Electric,112015,4.02
+2023,Petrol,1812327,64.96
+2023,Plug-in hybrid,104792,3.76
+2024,Diesel,706313,25.08
+2024,Electric,199255,7.07
+2024,Petrol,1788359,63.49
+2024,Plug-in hybrid,122830,4.36
+2025,Diesel,643509,22.55
+2025,Electric,343258,12.03
+2025,Petrol,1739685,60.96
+2025,Plug-in hybrid,127388,4.46
+2026,Diesel,578942,19.95
+2026,Electric,539041,18.57
+2026,Petrol,1656838,57.08
+2026,Plug-in hybrid,127667,4.4

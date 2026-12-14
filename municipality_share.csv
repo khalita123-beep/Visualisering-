@@ -1,0 +1,2674 @@
+year,municipality,ownership,cars_total,cars_electric,electric_share_pct
+2018,Aabenraa,All owners,37516,68,0.18
+2019,Aabenraa,All owners,38417,72,0.19
+2020,Aabenraa,All owners,38783,118,0.3
+2021,Aabenraa,All owners,39592,296,0.75
+2022,Aabenraa,All owners,40872,660,1.61
+2023,Aabenraa,All owners,41088,1196,2.91
+2024,Aabenraa,All owners,41027,2643,6.44
+2025,Aabenraa,All owners,42192,5279,12.51
+2026,Aabenraa,All owners,42419,8359,19.71
+2018,Aalborg,All owners,85031,224,0.26
+2019,Aalborg,All owners,87859,248,0.28
+2020,Aalborg,All owners,89890,395,0.44
+2021,Aalborg,All owners,92983,796,0.86
+2022,Aalborg,All owners,95632,1696,1.77
+2023,Aalborg,All owners,96550,3074,3.18
+2024,Aalborg,All owners,97721,5863,6.0
+2025,Aalborg,All owners,99294,10290,10.36
+2026,Aalborg,All owners,100776,16507,16.38
+2018,Aarhus,All owners,115810,372,0.32
+2019,Aarhus,All owners,117854,439,0.37
+2020,Aarhus,All owners,120099,794,0.66
+2021,Aarhus,All owners,123660,1681,1.36
+2022,Aarhus,All owners,127683,3530,2.76
+2023,Aarhus,All owners,128753,6045,4.7
+2024,Aarhus,All owners,130030,10527,8.1
+2025,Aarhus,All owners,130832,17453,13.34
+2026,Aarhus,All owners,132718,26420,19.91
+2018,Albertslund,All owners,9582,19,0.2
+2019,Albertslund,All owners,10046,25,0.25
+2020,Albertslund,All owners,10833,43,0.4
+2021,Albertslund,All owners,11186,158,1.41
+2022,Albertslund,All owners,11424,254,2.22
+2023,Albertslund,All owners,11687,468,4.0
+2024,Albertslund,All owners,11586,693,5.98
+2025,Albertslund,All owners,11523,1060,9.2
+2026,Albertslund,All owners,11874,1667,14.04
+2018,Allerød,All owners,11435,74,0.65
+2019,Allerød,All owners,11761,91,0.77
+2020,Allerød,All owners,11481,117,1.02
+2021,Allerød,All owners,11761,240,2.04
+2022,Allerød,All owners,11930,459,3.85
+2023,Allerød,All owners,11978,789,6.59
+2024,Allerød,All owners,12320,1387,11.26
+2025,Allerød,All owners,12869,2389,18.56
+2026,Allerød,All owners,13497,3675,27.23
+2018,Assens,All owners,20862,31,0.15
+2019,Assens,All owners,21180,41,0.19
+2020,Assens,All owners,21529,61,0.28
+2021,Assens,All owners,22079,118,0.53
+2022,Assens,All owners,22635,328,1.45
+2023,Assens,All owners,22585,556,2.46
+2024,Assens,All owners,22857,1018,4.45
+2025,Assens,All owners,23075,1877,8.13
+2026,Assens,All owners,23436,3096,13.21
+2018,Ballerup,All owners,19478,70,0.36
+2019,Ballerup,All owners,19587,83,0.42
+2020,Ballerup,All owners,19827,112,0.56
+2021,Ballerup,All owners,19573,235,1.2
+2022,Ballerup,All owners,19759,464,2.35
+2023,Ballerup,All owners,19934,791,3.97
+2024,Ballerup,All owners,20326,1344,6.61
+2025,Ballerup,All owners,20739,2211,10.66
+2026,Ballerup,All owners,20985,3317,15.81
+2018,Billund,All owners,13321,13,0.1
+2019,Billund,All owners,13651,28,0.21
+2020,Billund,All owners,13958,54,0.39
+2021,Billund,All owners,14138,104,0.74
+2022,Billund,All owners,14414,242,1.68
+2023,Billund,All owners,14558,446,3.06
+2024,Billund,All owners,14647,769,5.25
+2025,Billund,All owners,14807,1508,10.18
+2026,Billund,All owners,14942,2276,15.23
+2018,Bornholm,All owners,17613,24,0.14
+2019,Bornholm,All owners,17913,34,0.19
+2020,Bornholm,All owners,18447,55,0.3
+2021,Bornholm,All owners,19090,126,0.66
+2022,Bornholm,All owners,19563,269,1.38
+2023,Bornholm,All owners,19627,451,2.3
+2024,Bornholm,All owners,19668,745,3.79
+2025,Bornholm,All owners,19781,1173,5.93
+2026,Bornholm,All owners,20018,1711,8.55
+2018,Brøndby,All owners,25005,63,0.25
+2019,Brøndby,All owners,27843,89,0.32
+2020,Brøndby,All owners,24470,261,1.07
+2021,Brøndby,All owners,28462,1085,3.81
+2022,Brøndby,All owners,34350,2730,7.95
+2023,Brøndby,All owners,40637,4695,11.55
+2024,Brøndby,All owners,55982,8558,15.29
+2025,Brøndby,All owners,61503,16698,27.15
+2026,Brøndby,All owners,60732,31382,51.67
+2018,Brønderslev,All owners,17492,35,0.2
+2019,Brønderslev,All owners,17925,40,0.22
+2020,Brønderslev,All owners,18229,55,0.3
+2021,Brønderslev,All owners,18580,126,0.68
+2022,Brønderslev,All owners,19117,257,1.34
+2023,Brønderslev,All owners,19289,489,2.54
+2024,Brønderslev,All owners,19426,929,4.78
+2025,Brønderslev,All owners,19686,1688,8.57
+2026,Brønderslev,All owners,20035,2846,14.21
+2018,Dragør,All owners,5936,37,0.62
+2019,Dragør,All owners,6008,37,0.62
+2020,Dragør,All owners,6055,60,0.99
+2021,Dragør,All owners,6178,118,1.91
+2022,Dragør,All owners,6219,250,4.02
+2023,Dragør,All owners,6252,416,6.65
+2024,Dragør,All owners,6257,633,10.12
+2025,Dragør,All owners,6197,905,14.6
+2026,Dragør,All owners,6229,1235,19.83
+2018,Egedal,All owners,19615,64,0.33
+2019,Egedal,All owners,20128,81,0.4
+2020,Egedal,All owners,20356,137,0.67
+2021,Egedal,All owners,20812,273,1.31
+2022,Egedal,All owners,21340,593,2.78
+2023,Egedal,All owners,21550,1080,5.01
+2024,Egedal,All owners,21740,1844,8.48
+2025,Egedal,All owners,22027,2902,13.17
+2026,Egedal,All owners,22286,4307,19.33
+2018,Esbjerg,All owners,51107,72,0.14
+2019,Esbjerg,All owners,52295,87,0.17
+2020,Esbjerg,All owners,53228,131,0.25
+2021,Esbjerg,All owners,54618,305,0.56
+2022,Esbjerg,All owners,55485,725,1.31
+2023,Esbjerg,All owners,55361,1457,2.63
+2024,Esbjerg,All owners,55506,2924,5.27
+2025,Esbjerg,All owners,55996,5384,9.61
+2026,Esbjerg,All owners,56865,8574,15.08
+2018,Faaborg-Midtfyn,All owners,25632,39,0.15
+2019,Faaborg-Midtfyn,All owners,26220,61,0.23
+2020,Faaborg-Midtfyn,All owners,26659,92,0.35
+2021,Faaborg-Midtfyn,All owners,27286,176,0.65
+2022,Faaborg-Midtfyn,All owners,27774,403,1.45
+2023,Faaborg-Midtfyn,All owners,27992,681,2.43
+2024,Faaborg-Midtfyn,All owners,28252,1197,4.24
+2025,Faaborg-Midtfyn,All owners,28781,2215,7.7
+2026,Faaborg-Midtfyn,All owners,29385,3671,12.49
+2018,Fanø,All owners,1229,3,0.24
+2019,Fanø,All owners,1258,3,0.24
+2020,Fanø,All owners,1336,6,0.45
+2021,Fanø,All owners,1367,11,0.8
+2022,Fanø,All owners,1401,17,1.21
+2023,Fanø,All owners,1400,29,2.07
+2024,Fanø,All owners,1397,54,3.87
+2025,Fanø,All owners,1384,91,6.58
+2026,Fanø,All owners,1414,149,10.54
+2018,Favrskov,All owners,23550,70,0.3
+2019,Favrskov,All owners,24024,88,0.37
+2020,Favrskov,All owners,24428,139,0.57
+2021,Favrskov,All owners,24971,253,1.01
+2022,Favrskov,All owners,25925,567,2.19
+2023,Favrskov,All owners,26268,1041,3.96
+2024,Favrskov,All owners,26415,1896,7.18
+2025,Favrskov,All owners,26693,3238,12.13
+2026,Favrskov,All owners,27163,5020,18.48
+2018,Faxe,All owners,17477,33,0.19
+2019,Faxe,All owners,17865,41,0.23
+2020,Faxe,All owners,18318,67,0.37
+2021,Faxe,All owners,18928,149,0.79
+2022,Faxe,All owners,19595,375,1.91
+2023,Faxe,All owners,19699,687,3.49
+2024,Faxe,All owners,20001,1166,5.83
+2025,Faxe,All owners,20431,1939,9.49
+2026,Faxe,All owners,21058,3054,14.5
+2018,Fredensborg,All owners,17319,73,0.42
+2019,Fredensborg,All owners,17767,86,0.48
+2020,Fredensborg,All owners,18016,150,0.83
+2021,Fredensborg,All owners,18396,306,1.66
+2022,Fredensborg,All owners,18771,638,3.4
+2023,Fredensborg,All owners,18861,1043,5.53
+2024,Fredensborg,All owners,19104,1626,8.51
+2025,Fredensborg,All owners,19234,2452,12.75
+2026,Fredensborg,All owners,19548,3639,18.62
+2018,Fredericia,All owners,22879,55,0.24
+2019,Fredericia,All owners,23362,61,0.26
+2020,Fredericia,All owners,23787,111,0.47
+2021,Fredericia,All owners,24439,284,1.16
+2022,Fredericia,All owners,24955,608,2.44
+2023,Fredericia,All owners,25208,996,3.95
+2024,Fredericia,All owners,25313,1682,6.64
+2025,Fredericia,All owners,25702,2932,11.41
+2026,Fredericia,All owners,26149,4582,17.52
+2018,Frederiksberg,All owners,24514,122,0.5
+2019,Frederiksberg,All owners,24727,126,0.51
+2020,Frederiksberg,All owners,24644,206,0.84
+2021,Frederiksberg,All owners,25298,391,1.55
+2022,Frederiksberg,All owners,25669,732,2.85
+2023,Frederiksberg,All owners,25416,1151,4.53
+2024,Frederiksberg,All owners,25212,1793,7.11
+2025,Frederiksberg,All owners,24954,2548,10.21
+2026,Frederiksberg,All owners,25046,3714,14.83
+2018,Frederikshavn,All owners,27208,53,0.19
+2019,Frederikshavn,All owners,27778,50,0.18
+2020,Frederikshavn,All owners,28159,79,0.28
+2021,Frederikshavn,All owners,28718,178,0.62
+2022,Frederikshavn,All owners,29049,420,1.45
+2023,Frederikshavn,All owners,28767,686,2.38
+2024,Frederikshavn,All owners,28904,1335,4.62
+2025,Frederikshavn,All owners,29075,2597,8.93
+2026,Frederikshavn,All owners,29428,4426,15.04
+2018,Frederikssund,All owners,21352,58,0.27
+2019,Frederikssund,All owners,21940,81,0.37
+2020,Frederikssund,All owners,22404,142,0.63
+2021,Frederikssund,All owners,23069,302,1.31
+2022,Frederikssund,All owners,23667,636,2.69
+2023,Frederikssund,All owners,23781,1007,4.23
+2024,Frederikssund,All owners,24236,1662,6.86
+2025,Frederikssund,All owners,24774,2683,10.83
+2026,Frederikssund,All owners,25399,4139,16.3
+2018,Furesø,All owners,16675,94,0.56
+2019,Furesø,All owners,16896,116,0.69
+2020,Furesø,All owners,17201,188,1.09
+2021,Furesø,All owners,17512,352,2.01
+2022,Furesø,All owners,17884,699,3.91
+2023,Furesø,All owners,18030,1139,6.32
+2024,Furesø,All owners,18237,1776,9.74
+2025,Furesø,All owners,18323,2557,13.96
+2026,Furesø,All owners,18365,3626,19.74
+2018,Gentofte,All owners,27030,314,1.16
+2019,Gentofte,All owners,27025,322,1.19
+2020,Gentofte,All owners,26895,469,1.74
+2021,Gentofte,All owners,27137,840,3.1
+2022,Gentofte,All owners,27527,1470,5.34
+2023,Gentofte,All owners,27574,2183,7.92
+2024,Gentofte,All owners,27582,3003,10.89
+2025,Gentofte,All owners,27438,3933,14.33
+2026,Gentofte,All owners,27288,5196,19.04
+2018,Gladsaxe,All owners,32383,113,0.35
+2019,Gladsaxe,All owners,33133,136,0.41
+2020,Gladsaxe,All owners,38743,283,0.73
+2021,Gladsaxe,All owners,34828,495,1.42
+2022,Gladsaxe,All owners,34461,973,2.82
+2023,Gladsaxe,All owners,33766,1637,4.85
+2024,Gladsaxe,All owners,32579,2502,7.68
+2025,Gladsaxe,All owners,34266,3806,11.11
+2026,Gladsaxe,All owners,33271,6079,18.27
+2018,Glostrup,All owners,10861,34,0.31
+2019,Glostrup,All owners,10745,39,0.36
+2020,Glostrup,All owners,11808,84,0.71
+2021,Glostrup,All owners,12296,199,1.62
+2022,Glostrup,All owners,12711,738,5.81
+2023,Glostrup,All owners,13688,1145,8.36
+2024,Glostrup,All owners,9664,654,6.77
+2025,Glostrup,All owners,10129,1049,10.36
+2026,Glostrup,All owners,10359,1671,16.13
+2018,Greve,All owners,21653,115,0.53
+2019,Greve,All owners,22010,144,0.65
+2020,Greve,All owners,22355,179,0.8
+2021,Greve,All owners,22789,377,1.65
+2022,Greve,All owners,23167,739,3.19
+2023,Greve,All owners,23353,1241,5.31
+2024,Greve,All owners,23705,2101,8.86
+2025,Greve,All owners,24250,3229,13.32
+2026,Greve,All owners,24579,4826,19.63
+2018,Gribskov,All owners,21148,57,0.27
+2019,Gribskov,All owners,21562,65,0.3
+2020,Gribskov,All owners,21823,124,0.57
+2021,Gribskov,All owners,22328,253,1.13
+2022,Gribskov,All owners,22729,518,2.28
+2023,Gribskov,All owners,22858,864,3.78
+2024,Gribskov,All owners,23266,1418,6.09
+2025,Gribskov,All owners,23417,2235,9.54
+2026,Gribskov,All owners,23794,3409,14.33
+2018,Guldborgsund,All owners,29029,35,0.12
+2019,Guldborgsund,All owners,29543,43,0.15
+2020,Guldborgsund,All owners,30147,65,0.22
+2021,Guldborgsund,All owners,30928,156,0.5
+2022,Guldborgsund,All owners,31578,373,1.18
+2023,Guldborgsund,All owners,31519,653,2.07
+2024,Guldborgsund,All owners,31647,1151,3.64
+2025,Guldborgsund,All owners,31869,2139,6.71
+2026,Guldborgsund,All owners,32324,3510,10.86
+2018,Haderslev,All owners,27204,36,0.13
+2019,Haderslev,All owners,27693,47,0.17
+2020,Haderslev,All owners,28171,71,0.25
+2021,Haderslev,All owners,28710,165,0.57
+2022,Haderslev,All owners,29153,453,1.55
+2023,Haderslev,All owners,29189,737,2.52
+2024,Haderslev,All owners,29521,1361,4.61
+2025,Haderslev,All owners,30022,2619,8.72
+2026,Haderslev,All owners,30561,4272,13.98
+2018,Halsnæs,All owners,14798,13,0.09
+2019,Halsnæs,All owners,15265,30,0.2
+2020,Halsnæs,All owners,15685,51,0.33
+2021,Halsnæs,All owners,16019,144,0.9
+2022,Halsnæs,All owners,16281,326,2.0
+2023,Halsnæs,All owners,16240,544,3.35
+2024,Halsnæs,All owners,16472,914,5.55
+2025,Halsnæs,All owners,16801,1503,8.95
+2026,Halsnæs,All owners,17310,2355,13.6
+2018,Hedensted,All owners,24661,49,0.2
+2019,Hedensted,All owners,25221,54,0.21
+2020,Hedensted,All owners,25761,75,0.29
+2021,Hedensted,All owners,26353,163,0.62
+2022,Hedensted,All owners,27044,392,1.45
+2023,Hedensted,All owners,27343,761,2.78
+2024,Hedensted,All owners,28036,1435,5.12
+2025,Hedensted,All owners,28885,2704,9.36
+2026,Hedensted,All owners,30105,4644,15.43
+2018,Hele landet,All owners,2529827,8765,0.35
+2019,Hele landet,All owners,2594250,10037,0.39
+2020,Hele landet,All owners,2651502,15507,0.58
+2021,Hele landet,All owners,2723411,31886,1.17
+2022,Hele landet,All owners,2787237,66610,2.39
+2023,Hele landet,All owners,2800798,112674,4.02
+2024,Hele landet,All owners,2827721,200108,7.08
+2025,Hele landet,All owners,2864787,344439,12.02
+2026,Hele landet,All owners,2913896,540980,18.57
+2018,Helsingør,All owners,25286,84,0.33
+2019,Helsingør,All owners,25973,103,0.4
+2020,Helsingør,All owners,26438,163,0.62
+2021,Helsingør,All owners,27223,356,1.31
+2022,Helsingør,All owners,27854,777,2.79
+2023,Helsingør,All owners,28004,1216,4.34
+2024,Helsingør,All owners,28462,1960,6.89
+2025,Helsingør,All owners,28608,3025,10.57
+2026,Helsingør,All owners,29071,4492,15.45
+2018,Herlev,All owners,13503,53,0.39
+2019,Herlev,All owners,14219,54,0.38
+2020,Herlev,All owners,14624,84,0.57
+2021,Herlev,All owners,14938,169,1.13
+2022,Herlev,All owners,15359,365,2.38
+2023,Herlev,All owners,15590,654,4.19
+2024,Herlev,All owners,16792,1591,9.47
+2025,Herlev,All owners,16921,3468,20.5
+2026,Herlev,All owners,18391,6303,34.27
+2018,Herning,All owners,41872,76,0.18
+2019,Herning,All owners,42691,84,0.2
+2020,Herning,All owners,43878,167,0.38
+2021,Herning,All owners,45230,321,0.71
+2022,Herning,All owners,45215,771,1.71
+2023,Herning,All owners,45487,1372,3.02
+2024,Herning,All owners,45893,2562,5.58
+2025,Herning,All owners,46625,4792,10.28
+2026,Herning,All owners,47760,7579,15.87
+2018,Hillerød,All owners,22338,97,0.43
+2019,Hillerød,All owners,23341,140,0.6
+2020,Hillerød,All owners,23984,212,0.88
+2021,Hillerød,All owners,24813,536,2.16
+2022,Hillerød,All owners,25802,911,3.53
+2023,Hillerød,All owners,25887,1417,5.47
+2024,Hillerød,All owners,25813,2354,9.12
+2025,Hillerød,All owners,25729,3322,12.91
+2026,Hillerød,All owners,25257,4697,18.6
+2018,Hjørring,All owners,31368,50,0.16
+2019,Hjørring,All owners,32913,54,0.16
+2020,Hjørring,All owners,33987,97,0.29
+2021,Hjørring,All owners,34558,171,0.49
+2022,Hjørring,All owners,35262,424,1.2
+2023,Hjørring,All owners,35288,767,2.17
+2024,Hjørring,All owners,35678,1597,4.48
+2025,Hjørring,All owners,36287,3042,8.38
+2026,Hjørring,All owners,36617,5080,13.87
+2018,Holbæk,All owners,32976,62,0.19
+2019,Holbæk,All owners,33766,94,0.28
+2020,Holbæk,All owners,34418,147,0.43
+2021,Holbæk,All owners,35671,344,0.96
+2022,Holbæk,All owners,36755,804,2.19
+2023,Holbæk,All owners,37019,1352,3.65
+2024,Holbæk,All owners,37510,2329,6.21
+2025,Holbæk,All owners,38053,3851,10.12
+2026,Holbæk,All owners,38877,6098,15.69
+2018,Holstebro,All owners,26596,33,0.12
+2019,Holstebro,All owners,27294,40,0.15
+2020,Holstebro,All owners,27790,62,0.22
+2021,Holstebro,All owners,28519,153,0.54
+2022,Holstebro,All owners,29072,437,1.5
+2023,Holstebro,All owners,29112,817,2.81
+2024,Holstebro,All owners,29458,1593,5.41
+2025,Holstebro,All owners,29778,3180,10.68
+2026,Holstebro,All owners,30240,5101,16.87
+2018,Horsens,All owners,39236,78,0.2
+2019,Horsens,All owners,40293,93,0.23
+2020,Horsens,All owners,45055,161,0.36
+2021,Horsens,All owners,47006,331,0.7
+2022,Horsens,All owners,49512,776,1.57
+2023,Horsens,All owners,50626,1525,3.01
+2024,Horsens,All owners,52388,2968,5.67
+2025,Horsens,All owners,53553,5643,10.54
+2026,Horsens,All owners,54921,9131,16.63
+2018,Hvidovre,All owners,26636,182,0.68
+2019,Hvidovre,All owners,27278,190,0.7
+2020,Hvidovre,All owners,24860,337,1.36
+2021,Hvidovre,All owners,28270,521,1.84
+2022,Hvidovre,All owners,28366,908,3.2
+2023,Hvidovre,All owners,28449,1329,4.67
+2024,Hvidovre,All owners,29774,2991,10.05
+2025,Hvidovre,All owners,31595,7646,24.2
+2026,Hvidovre,All owners,33166,11112,33.5
+2018,Høje-Taastrup,All owners,33129,88,0.27
+2019,Høje-Taastrup,All owners,34571,78,0.23
+2020,Høje-Taastrup,All owners,37340,157,0.42
+2021,Høje-Taastrup,All owners,39800,847,2.13
+2022,Høje-Taastrup,All owners,41657,1992,4.78
+2023,Høje-Taastrup,All owners,43186,3453,8.0
+2024,Høje-Taastrup,All owners,46527,8926,19.18
+2025,Høje-Taastrup,All owners,48547,13876,28.58
+2026,Høje-Taastrup,All owners,55840,21638,38.75
+2018,Hørsholm,All owners,11522,78,0.68
+2019,Hørsholm,All owners,12082,84,0.7
+2020,Hørsholm,All owners,12536,129,1.03
+2021,Hørsholm,All owners,13374,279,2.09
+2022,Hørsholm,All owners,14016,566,4.04
+2023,Hørsholm,All owners,14138,945,6.68
+2024,Hørsholm,All owners,15207,1500,9.86
+2025,Hørsholm,All owners,14142,2057,14.55
+2026,Hørsholm,All owners,15562,3081,19.8
+2018,Ikast-Brande,All owners,22927,32,0.14
+2019,Ikast-Brande,All owners,23869,41,0.17
+2020,Ikast-Brande,All owners,21336,96,0.45
+2021,Ikast-Brande,All owners,21938,202,0.92
+2022,Ikast-Brande,All owners,22642,413,1.82
+2023,Ikast-Brande,All owners,22991,743,3.23
+2024,Ikast-Brande,All owners,23451,1372,5.85
+2025,Ikast-Brande,All owners,24025,2447,10.19
+2026,Ikast-Brande,All owners,24629,4005,16.26
+2018,Ishøj,All owners,7941,19,0.24
+2019,Ishøj,All owners,8090,18,0.22
+2020,Ishøj,All owners,8282,37,0.45
+2021,Ishøj,All owners,8645,96,1.11
+2022,Ishøj,All owners,8892,193,2.17
+2023,Ishøj,All owners,8845,324,3.66
+2024,Ishøj,All owners,8851,546,6.17
+2025,Ishøj,All owners,9030,891,9.87
+2026,Ishøj,All owners,9119,1385,15.19
+2018,Jammerbugt,All owners,19533,50,0.26
+2019,Jammerbugt,All owners,19889,69,0.35
+2020,Jammerbugt,All owners,20159,84,0.42
+2021,Jammerbugt,All owners,20514,124,0.6
+2022,Jammerbugt,All owners,20963,301,1.44
+2023,Jammerbugt,All owners,21157,580,2.74
+2024,Jammerbugt,All owners,21246,1062,5.0
+2025,Jammerbugt,All owners,21391,1939,9.06
+2026,Jammerbugt,All owners,21865,3134,14.33
+2018,Kalundborg,All owners,24027,38,0.16
+2019,Kalundborg,All owners,24443,44,0.18
+2020,Kalundborg,All owners,24834,75,0.3
+2021,Kalundborg,All owners,25435,161,0.63
+2022,Kalundborg,All owners,25837,379,1.47
+2023,Kalundborg,All owners,25927,643,2.48
+2024,Kalundborg,All owners,26167,1068,4.08
+2025,Kalundborg,All owners,26463,1986,7.5
+2026,Kalundborg,All owners,26664,3188,11.96
+2018,Kerteminde,All owners,11700,14,0.12
+2019,Kerteminde,All owners,11852,20,0.17
+2020,Kerteminde,All owners,12036,37,0.31
+2021,Kerteminde,All owners,12366,68,0.55
+2022,Kerteminde,All owners,12645,183,1.45
+2023,Kerteminde,All owners,12672,338,2.67
+2024,Kerteminde,All owners,12745,603,4.73
+2025,Kerteminde,All owners,12912,1104,8.55
+2026,Kerteminde,All owners,13132,1812,13.8
+2018,Kolding,All owners,43333,62,0.14
+2019,Kolding,All owners,44726,83,0.19
+2020,Kolding,All owners,45318,164,0.36
+2021,Kolding,All owners,45880,408,0.89
+2022,Kolding,All owners,46586,918,1.97
+2023,Kolding,All owners,47121,1617,3.43
+2024,Kolding,All owners,47388,2944,6.21
+2025,Kolding,All owners,48023,5234,10.9
+2026,Kolding,All owners,48616,8282,17.04
+2018,København,All owners,157165,2500,1.59
+2019,København,All owners,159672,2535,1.59
+2020,København,All owners,165340,3044,1.84
+2021,København,All owners,168259,4332,2.57
+2022,København,All owners,171622,7156,4.17
+2023,København,All owners,169612,11002,6.49
+2024,København,All owners,170847,19817,11.6
+2025,København,All owners,172675,31202,18.07
+2026,København,All owners,173740,46480,26.75
+2018,Køge,All owners,25973,72,0.28
+2019,Køge,All owners,26443,92,0.35
+2020,Køge,All owners,27073,171,0.63
+2021,Køge,All owners,27935,373,1.34
+2022,Køge,All owners,28563,861,3.01
+2023,Køge,All owners,28688,1351,4.71
+2024,Køge,All owners,28837,2116,7.34
+2025,Køge,All owners,29451,3722,12.64
+2026,Køge,All owners,29901,5659,18.93
+2018,Langeland,All owners,5978,11,0.18
+2019,Langeland,All owners,6088,11,0.18
+2020,Langeland,All owners,6227,18,0.29
+2021,Langeland,All owners,6387,35,0.55
+2022,Langeland,All owners,6425,61,0.95
+2023,Langeland,All owners,6489,97,1.49
+2024,Langeland,All owners,6507,154,2.37
+2025,Langeland,All owners,6544,282,4.31
+2026,Langeland,All owners,6595,515,7.81
+2018,Lejre,All owners,13341,54,0.4
+2019,Lejre,All owners,13722,70,0.51
+2020,Lejre,All owners,13949,113,0.81
+2021,Lejre,All owners,14357,220,1.53
+2022,Lejre,All owners,14719,474,3.22
+2023,Lejre,All owners,14908,791,5.31
+2024,Lejre,All owners,15202,1221,8.03
+2025,Lejre,All owners,15486,1955,12.62
+2026,Lejre,All owners,15946,2947,18.48
+2018,Lemvig,All owners,9921,20,0.2
+2019,Lemvig,All owners,10110,21,0.21
+2020,Lemvig,All owners,10213,31,0.3
+2021,Lemvig,All owners,10381,42,0.4
+2022,Lemvig,All owners,10434,126,1.21
+2023,Lemvig,All owners,10301,207,2.01
+2024,Lemvig,All owners,10360,388,3.75
+2025,Lemvig,All owners,10415,836,8.03
+2026,Lemvig,All owners,10535,1412,13.4
+2018,Lolland,All owners,19168,17,0.09
+2019,Lolland,All owners,19419,20,0.1
+2020,Lolland,All owners,19658,37,0.19
+2021,Lolland,All owners,19917,77,0.39
+2022,Lolland,All owners,19999,179,0.9
+2023,Lolland,All owners,19827,323,1.63
+2024,Lolland,All owners,19869,552,2.78
+2025,Lolland,All owners,20088,1053,5.24
+2026,Lolland,All owners,20109,1823,9.07
+2018,Lyngby-Taarbæk,All owners,19935,169,0.85
+2019,Lyngby-Taarbæk,All owners,20331,192,0.94
+2020,Lyngby-Taarbæk,All owners,20796,294,1.41
+2021,Lyngby-Taarbæk,All owners,21242,555,2.61
+2022,Lyngby-Taarbæk,All owners,21864,908,4.15
+2023,Lyngby-Taarbæk,All owners,21886,1387,6.34
+2024,Lyngby-Taarbæk,All owners,22318,2208,9.89
+2025,Lyngby-Taarbæk,All owners,21775,3057,14.04
+2026,Lyngby-Taarbæk,All owners,21742,4110,18.9
+2018,Læsø,All owners,785,12,1.53
+2019,Læsø,All owners,797,13,1.63
+2020,Læsø,All owners,792,11,1.39
+2021,Læsø,All owners,844,28,3.32
+2022,Læsø,All owners,875,30,3.43
+2023,Læsø,All owners,872,33,3.78
+2024,Læsø,All owners,857,41,4.78
+2025,Læsø,All owners,891,57,6.4
+2026,Læsø,All owners,887,71,8.0
+2018,Mariagerfjord,All owners,21032,46,0.22
+2019,Mariagerfjord,All owners,21459,59,0.27
+2020,Mariagerfjord,All owners,21758,99,0.46
+2021,Mariagerfjord,All owners,22136,168,0.76
+2022,Mariagerfjord,All owners,22450,371,1.65
+2023,Mariagerfjord,All owners,22513,651,2.89
+2024,Mariagerfjord,All owners,22628,1200,5.3
+2025,Mariagerfjord,All owners,22951,2147,9.35
+2026,Mariagerfjord,All owners,23381,3456,14.78
+2018,Middelfart,All owners,19350,42,0.22
+2019,Middelfart,All owners,20088,56,0.28
+2020,Middelfart,All owners,20998,91,0.43
+2021,Middelfart,All owners,22079,228,1.03
+2022,Middelfart,All owners,23606,556,2.36
+2023,Middelfart,All owners,23873,974,4.08
+2024,Middelfart,All owners,25849,1694,6.55
+2025,Middelfart,All owners,25096,2855,11.38
+2026,Middelfart,All owners,22215,3979,17.91
+2018,Morsø,All owners,12470,131,1.05
+2019,Morsø,All owners,13014,128,0.98
+2020,Morsø,All owners,13513,147,1.09
+2021,Morsø,All owners,14329,154,1.07
+2022,Morsø,All owners,16158,275,1.7
+2023,Morsø,All owners,17426,420,2.41
+2024,Morsø,All owners,17311,741,4.28
+2025,Morsø,All owners,17115,1414,8.26
+2026,Morsø,All owners,17115,2689,15.71
+2018,Norddjurs,All owners,18642,16,0.09
+2019,Norddjurs,All owners,18857,20,0.11
+2020,Norddjurs,All owners,19077,43,0.23
+2021,Norddjurs,All owners,19552,110,0.56
+2022,Norddjurs,All owners,19749,250,1.27
+2023,Norddjurs,All owners,19770,399,2.02
+2024,Norddjurs,All owners,19870,699,3.52
+2025,Norddjurs,All owners,20186,1328,6.58
+2026,Norddjurs,All owners,20421,2242,10.98
+2018,Nordfyns,All owners,15011,17,0.11
+2019,Nordfyns,All owners,15478,22,0.14
+2020,Nordfyns,All owners,15690,45,0.29
+2021,Nordfyns,All owners,16083,91,0.57
+2022,Nordfyns,All owners,16419,233,1.42
+2023,Nordfyns,All owners,16329,420,2.57
+2024,Nordfyns,All owners,16382,782,4.77
+2025,Nordfyns,All owners,16611,1433,8.63
+2026,Nordfyns,All owners,16809,2246,13.36
+2018,Nyborg,All owners,14495,21,0.14
+2019,Nyborg,All owners,14927,25,0.17
+2020,Nyborg,All owners,15194,45,0.3
+2021,Nyborg,All owners,15521,94,0.61
+2022,Nyborg,All owners,15861,237,1.49
+2023,Nyborg,All owners,15867,434,2.74
+2024,Nyborg,All owners,16105,803,4.99
+2025,Nyborg,All owners,16428,1476,8.98
+2026,Nyborg,All owners,16724,2322,13.88
+2018,Næstved,All owners,37566,50,0.13
+2019,Næstved,All owners,38447,69,0.18
+2020,Næstved,All owners,39311,132,0.34
+2021,Næstved,All owners,40618,349,0.86
+2022,Næstved,All owners,41586,902,2.17
+2023,Næstved,All owners,41846,1535,3.67
+2024,Næstved,All owners,42280,2485,5.88
+2025,Næstved,All owners,42863,4154,9.69
+2026,Næstved,All owners,43708,6524,14.93
+2018,Odder,All owners,10689,17,0.16
+2019,Odder,All owners,10854,25,0.23
+2020,Odder,All owners,11135,51,0.46
+2021,Odder,All owners,11509,114,0.99
+2022,Odder,All owners,11856,262,2.21
+2023,Odder,All owners,12045,455,3.78
+2024,Odder,All owners,12227,829,6.78
+2025,Odder,All owners,12479,1424,11.41
+2026,Odder,All owners,12799,2256,17.63
+2018,Odense,All owners,75612,170,0.22
+2019,Odense,All owners,77691,192,0.25
+2020,Odense,All owners,80397,329,0.41
+2021,Odense,All owners,82911,770,0.93
+2022,Odense,All owners,84850,1818,2.14
+2023,Odense,All owners,85751,3175,3.7
+2024,Odense,All owners,86237,5429,6.3
+2025,Odense,All owners,86376,9058,10.49
+2026,Odense,All owners,87730,14292,16.29
+2018,Odsherred,All owners,16883,23,0.14
+2019,Odsherred,All owners,17226,28,0.16
+2020,Odsherred,All owners,17603,59,0.34
+2021,Odsherred,All owners,17944,133,0.74
+2022,Odsherred,All owners,18292,313,1.71
+2023,Odsherred,All owners,18277,490,2.68
+2024,Odsherred,All owners,18200,818,4.49
+2025,Odsherred,All owners,18265,1358,7.43
+2026,Odsherred,All owners,18556,2202,11.87
+2018,Randers,All owners,43545,84,0.19
+2019,Randers,All owners,44552,101,0.23
+2020,Randers,All owners,45518,157,0.34
+2021,Randers,All owners,46818,350,0.75
+2022,Randers,All owners,47945,883,1.84
+2023,Randers,All owners,48183,1573,3.26
+2024,Randers,All owners,48634,2909,5.98
+2025,Randers,All owners,49364,5128,10.39
+2026,Randers,All owners,50251,8102,16.12
+2018,Rebild,All owners,15552,41,0.26
+2019,Rebild,All owners,16050,51,0.32
+2020,Rebild,All owners,16455,73,0.44
+2021,Rebild,All owners,16960,175,1.03
+2022,Rebild,All owners,17393,393,2.26
+2023,Rebild,All owners,17419,677,3.89
+2024,Rebild,All owners,17559,1199,6.83
+2025,Rebild,All owners,17816,2053,11.52
+2026,Rebild,All owners,18183,3222,17.72
+2018,Ringkøbing-Skjern,All owners,27923,40,0.14
+2019,Ringkøbing-Skjern,All owners,28563,49,0.17
+2020,Ringkøbing-Skjern,All owners,29232,83,0.28
+2021,Ringkøbing-Skjern,All owners,29871,158,0.53
+2022,Ringkøbing-Skjern,All owners,30429,354,1.16
+2023,Ringkøbing-Skjern,All owners,30512,644,2.11
+2024,Ringkøbing-Skjern,All owners,30845,1265,4.1
+2025,Ringkøbing-Skjern,All owners,30922,2460,7.96
+2026,Ringkøbing-Skjern,All owners,31530,4014,12.73
+2018,Ringsted,All owners,15092,28,0.19
+2019,Ringsted,All owners,15472,41,0.26
+2020,Ringsted,All owners,15885,86,0.54
+2021,Ringsted,All owners,16361,189,1.16
+2022,Ringsted,All owners,17009,400,2.35
+2023,Ringsted,All owners,17240,710,4.12
+2024,Ringsted,All owners,17328,1115,6.43
+2025,Ringsted,All owners,17447,1810,10.37
+2026,Ringsted,All owners,17781,2772,15.59
+2018,Roskilde,All owners,35646,134,0.38
+2019,Roskilde,All owners,36315,179,0.49
+2020,Roskilde,All owners,37175,283,0.76
+2021,Roskilde,All owners,38392,610,1.59
+2022,Roskilde,All owners,39375,1243,3.16
+2023,Roskilde,All owners,39659,2085,5.26
+2024,Roskilde,All owners,40110,3319,8.27
+2025,Roskilde,All owners,40594,5107,12.58
+2026,Roskilde,All owners,41542,7736,18.62
+2018,Rudersdal,All owners,58594,287,0.49
+2019,Rudersdal,All owners,64191,306,0.48
+2020,Rudersdal,All owners,67981,526,0.77
+2021,Rudersdal,All owners,68644,1399,2.04
+2022,Rudersdal,All owners,62981,2465,3.91
+2023,Rudersdal,All owners,53249,3855,7.24
+2024,Rudersdal,All owners,43683,6555,15.01
+2025,Rudersdal,All owners,40547,9467,23.35
+2026,Rudersdal,All owners,40134,13264,33.05
+2018,Rødovre,All owners,13337,41,0.31
+2019,Rødovre,All owners,13706,50,0.36
+2020,Rødovre,All owners,14060,75,0.53
+2021,Rødovre,All owners,14599,168,1.15
+2022,Rødovre,All owners,14864,335,2.25
+2023,Rødovre,All owners,15052,614,4.08
+2024,Rødovre,All owners,15442,980,6.35
+2025,Rødovre,All owners,15490,1512,9.76
+2026,Rødovre,All owners,15645,2339,14.95
+2018,Samsø,All owners,1758,20,1.14
+2019,Samsø,All owners,1785,17,0.95
+2020,Samsø,All owners,1791,27,1.51
+2021,Samsø,All owners,1843,37,2.01
+2022,Samsø,All owners,1892,52,2.75
+2023,Samsø,All owners,1882,60,3.19
+2024,Samsø,All owners,1886,94,4.98
+2025,Samsø,All owners,1917,133,6.94
+2026,Samsø,All owners,1927,213,11.05
+2018,Silkeborg,All owners,67563,132,0.2
+2019,Silkeborg,All owners,67502,228,0.34
+2020,Silkeborg,All owners,67487,390,0.58
+2021,Silkeborg,All owners,70407,794,1.13
+2022,Silkeborg,All owners,76099,1468,1.93
+2023,Silkeborg,All owners,79143,2800,3.54
+2024,Silkeborg,All owners,74172,5386,7.26
+2025,Silkeborg,All owners,75168,12665,16.85
+2026,Silkeborg,All owners,79559,20814,26.16
+2018,Skanderborg,All owners,28962,91,0.31
+2019,Skanderborg,All owners,29801,109,0.37
+2020,Skanderborg,All owners,30484,182,0.6
+2021,Skanderborg,All owners,31354,428,1.37
+2022,Skanderborg,All owners,32152,928,2.89
+2023,Skanderborg,All owners,32523,1716,5.28
+2024,Skanderborg,All owners,32635,3055,9.36
+2025,Skanderborg,All owners,33196,5080,15.3
+2026,Skanderborg,All owners,33728,7596,22.52
+2018,Skive,All owners,22413,28,0.12
+2019,Skive,All owners,22768,30,0.13
+2020,Skive,All owners,23097,49,0.21
+2021,Skive,All owners,23496,112,0.48
+2022,Skive,All owners,23779,275,1.16
+2023,Skive,All owners,23736,439,1.85
+2024,Skive,All owners,23793,871,3.66
+2025,Skive,All owners,24174,1769,7.32
+2026,Skive,All owners,24295,2985,12.29
+2018,Slagelse,All owners,33906,54,0.16
+2019,Slagelse,All owners,34798,56,0.16
+2020,Slagelse,All owners,35537,91,0.26
+2021,Slagelse,All owners,36736,263,0.72
+2022,Slagelse,All owners,37665,647,1.72
+2023,Slagelse,All owners,37735,1081,2.86
+2024,Slagelse,All owners,38264,1908,4.99
+2025,Slagelse,All owners,39080,3399,8.7
+2026,Slagelse,All owners,39879,5437,13.63
+2018,Solrød,All owners,9683,39,0.4
+2019,Solrød,All owners,10056,50,0.5
+2020,Solrød,All owners,10192,79,0.78
+2021,Solrød,All owners,10492,184,1.75
+2022,Solrød,All owners,10741,375,3.49
+2023,Solrød,All owners,10949,652,5.95
+2024,Solrød,All owners,11164,1089,9.75
+2025,Solrød,All owners,11241,1693,15.06
+2026,Solrød,All owners,11447,2497,21.81
+2018,Sorø,All owners,14075,15,0.11
+2019,Sorø,All owners,14385,21,0.15
+2020,Sorø,All owners,14813,48,0.32
+2021,Sorø,All owners,15210,113,0.74
+2022,Sorø,All owners,15531,291,1.87
+2023,Sorø,All owners,15720,501,3.19
+2024,Sorø,All owners,15909,843,5.3
+2025,Sorø,All owners,16130,1468,9.1
+2026,Sorø,All owners,16532,2348,14.2
+2018,Stevns,All owners,11295,31,0.27
+2019,Stevns,All owners,11628,39,0.34
+2020,Stevns,All owners,11847,72,0.61
+2021,Stevns,All owners,12273,143,1.17
+2022,Stevns,All owners,12585,304,2.42
+2023,Stevns,All owners,12614,523,4.15
+2024,Stevns,All owners,12771,839,6.57
+2025,Stevns,All owners,12976,1350,10.4
+2026,Stevns,All owners,13282,2078,15.65
+2018,Struer,All owners,10166,22,0.22
+2019,Struer,All owners,10407,28,0.27
+2020,Struer,All owners,10561,44,0.42
+2021,Struer,All owners,10754,78,0.73
+2022,Struer,All owners,10916,172,1.58
+2023,Struer,All owners,10906,278,2.55
+2024,Struer,All owners,10931,498,4.56
+2025,Struer,All owners,10876,951,8.74
+2026,Struer,All owners,11113,1557,14.01
+2018,Svendborg,All owners,25730,62,0.24
+2019,Svendborg,All owners,26286,91,0.35
+2020,Svendborg,All owners,26863,143,0.53
+2021,Svendborg,All owners,27686,282,1.02
+2022,Svendborg,All owners,28421,522,1.84
+2023,Svendborg,All owners,28487,864,3.03
+2024,Svendborg,All owners,28745,1468,5.11
+2025,Svendborg,All owners,29204,2541,8.7
+2026,Svendborg,All owners,29580,3979,13.45
+2018,Syddjurs,All owners,21219,46,0.22
+2019,Syddjurs,All owners,21763,51,0.23
+2020,Syddjurs,All owners,22241,94,0.42
+2021,Syddjurs,All owners,22927,220,0.96
+2022,Syddjurs,All owners,23499,503,2.14
+2023,Syddjurs,All owners,23724,887,3.74
+2024,Syddjurs,All owners,23890,1511,6.32
+2025,Syddjurs,All owners,24061,2606,10.83
+2026,Syddjurs,All owners,24416,4006,16.41
+2018,Sønderborg,All owners,35355,82,0.23
+2019,Sønderborg,All owners,35956,78,0.22
+2020,Sønderborg,All owners,36502,124,0.34
+2021,Sønderborg,All owners,37275,287,0.77
+2022,Sønderborg,All owners,37780,658,1.74
+2023,Sønderborg,All owners,37973,1101,2.9
+2024,Sønderborg,All owners,38161,1945,5.1
+2025,Sønderborg,All owners,38697,3418,8.83
+2026,Sønderborg,All owners,39284,5415,13.78
+2018,Thisted,All owners,20832,37,0.18
+2019,Thisted,All owners,21231,46,0.22
+2020,Thisted,All owners,21504,60,0.28
+2021,Thisted,All owners,21894,121,0.55
+2022,Thisted,All owners,22158,280,1.26
+2023,Thisted,All owners,22255,535,2.4
+2024,Thisted,All owners,22244,931,4.19
+2025,Thisted,All owners,22439,1715,7.64
+2026,Thisted,All owners,22764,2915,12.81
+2018,Tårnby,All owners,15400,54,0.35
+2019,Tårnby,All owners,15557,69,0.44
+2020,Tårnby,All owners,15927,103,0.65
+2021,Tårnby,All owners,15927,214,1.34
+2022,Tårnby,All owners,16118,446,2.77
+2023,Tårnby,All owners,16092,711,4.42
+2024,Tårnby,All owners,16194,1178,7.27
+2025,Tårnby,All owners,16243,1790,11.02
+2026,Tårnby,All owners,16258,2698,16.59
+2018,Tønder,All owners,19052,15,0.08
+2019,Tønder,All owners,19449,19,0.1
+2020,Tønder,All owners,19586,39,0.2
+2021,Tønder,All owners,19796,94,0.47
+2022,Tønder,All owners,19855,236,1.19
+2023,Tønder,All owners,19879,397,2.0
+2024,Tønder,All owners,19940,739,3.71
+2025,Tønder,All owners,20124,1439,7.15
+2026,Tønder,All owners,20389,2416,11.85
+2018,Vallensbæk,All owners,6236,23,0.37
+2019,Vallensbæk,All owners,6421,31,0.48
+2020,Vallensbæk,All owners,6404,42,0.66
+2021,Vallensbæk,All owners,6566,93,1.42
+2022,Vallensbæk,All owners,6567,200,3.05
+2023,Vallensbæk,All owners,6722,314,4.67
+2024,Vallensbæk,All owners,6913,521,7.54
+2025,Vallensbæk,All owners,6978,832,11.92
+2026,Vallensbæk,All owners,7093,1257,17.72
+2018,Varde,All owners,25030,27,0.11
+2019,Varde,All owners,25643,33,0.13
+2020,Varde,All owners,26157,68,0.26
+2021,Varde,All owners,26721,147,0.55
+2022,Varde,All owners,27064,326,1.2
+2023,Varde,All owners,27062,615,2.27
+2024,Varde,All owners,27243,1255,4.61
+2025,Varde,All owners,27562,2369,8.6
+2026,Varde,All owners,28037,3823,13.64
+2018,Vejen,All owners,21594,34,0.16
+2019,Vejen,All owners,22058,42,0.19
+2020,Vejen,All owners,22525,68,0.3
+2021,Vejen,All owners,23020,133,0.58
+2022,Vejen,All owners,23331,314,1.35
+2023,Vejen,All owners,23326,545,2.34
+2024,Vejen,All owners,23627,1077,4.56
+2025,Vejen,All owners,23926,2033,8.5
+2026,Vejen,All owners,24421,3355,13.74
+2018,Vejle,All owners,52824,109,0.21
+2019,Vejle,All owners,54214,142,0.26
+2020,Vejle,All owners,55474,229,0.41
+2021,Vejle,All owners,57483,584,1.02
+2022,Vejle,All owners,59028,1290,2.19
+2023,Vejle,All owners,59645,2214,3.71
+2024,Vejle,All owners,60421,3937,6.52
+2025,Vejle,All owners,61696,6938,11.25
+2026,Vejle,All owners,62854,10828,17.23
+2018,Vesthimmerlands,All owners,18498,30,0.16
+2019,Vesthimmerlands,All owners,18970,43,0.23
+2020,Vesthimmerlands,All owners,19246,59,0.31
+2021,Vesthimmerlands,All owners,19607,127,0.65
+2022,Vesthimmerlands,All owners,19762,256,1.3
+2023,Vesthimmerlands,All owners,19804,444,2.24
+2024,Vesthimmerlands,All owners,19800,821,4.15
+2025,Vesthimmerlands,All owners,20051,1539,7.68
+2026,Vesthimmerlands,All owners,20216,2504,12.39
+2018,Viborg,All owners,46608,93,0.2
+2019,Viborg,All owners,48411,112,0.23
+2020,Viborg,All owners,49660,169,0.34
+2021,Viborg,All owners,51400,365,0.71
+2022,Viborg,All owners,51961,870,1.67
+2023,Viborg,All owners,52011,1598,3.07
+2024,Viborg,All owners,52891,2942,5.56
+2025,Viborg,All owners,53735,5404,10.06
+2026,Viborg,All owners,54625,8732,15.99
+2018,Vordingborg,All owners,22253,42,0.19
+2019,Vordingborg,All owners,22728,56,0.25
+2020,Vordingborg,All owners,23138,78,0.34
+2021,Vordingborg,All owners,23635,166,0.7
+2022,Vordingborg,All owners,23928,395,1.65
+2023,Vordingborg,All owners,23796,710,2.98
+2024,Vordingborg,All owners,23960,1164,4.86
+2025,Vordingborg,All owners,24133,1945,8.06
+2026,Vordingborg,All owners,24516,3070,12.52
+2018,Ærø,All owners,2561,2,0.08
+2019,Ærø,All owners,2595,4,0.15
+2020,Ærø,All owners,2616,10,0.38
+2021,Ærø,All owners,2681,20,0.75
+2022,Ærø,All owners,2735,37,1.35
+2023,Ærø,All owners,2767,64,2.31
+2024,Ærø,All owners,2761,83,3.01
+2025,Ærø,All owners,2744,135,4.92
+2026,Ærø,All owners,2776,197,7.1
+2018,Aabenraa,Businesses,8504,34,0.4
+2019,Aabenraa,Businesses,8705,27,0.31
+2020,Aabenraa,Businesses,8625,44,0.51
+2021,Aabenraa,Businesses,8891,131,1.47
+2022,Aabenraa,Businesses,9692,240,2.48
+2023,Aabenraa,Businesses,9682,470,4.85
+2024,Aabenraa,Businesses,9399,1284,13.66
+2025,Aabenraa,Businesses,10071,2736,27.17
+2026,Aabenraa,Businesses,9834,4200,42.71
+2018,Aalborg,Businesses,3513,36,1.02
+2019,Aalborg,Businesses,3857,36,0.93
+2020,Aalborg,Businesses,4180,59,1.41
+2021,Aalborg,Businesses,4598,134,2.91
+2022,Aalborg,Businesses,4891,193,3.95
+2023,Aalborg,Businesses,5372,289,5.38
+2024,Aalborg,Businesses,5614,460,8.19
+2025,Aalborg,Businesses,6079,782,12.86
+2026,Aalborg,Businesses,6200,1167,18.82
+2018,Aarhus,Businesses,6790,40,0.59
+2019,Aarhus,Businesses,5754,47,0.82
+2020,Aarhus,Businesses,5704,78,1.37
+2021,Aarhus,Businesses,5245,209,3.98
+2022,Aarhus,Businesses,6081,403,6.63
+2023,Aarhus,Businesses,6594,680,10.31
+2024,Aarhus,Businesses,6620,1003,15.15
+2025,Aarhus,Businesses,6290,1568,24.93
+2026,Aarhus,Businesses,6623,2308,34.85
+2018,Albertslund,Businesses,694,10,1.44
+2019,Albertslund,Businesses,918,12,1.31
+2020,Albertslund,Businesses,1609,14,0.87
+2021,Albertslund,Businesses,1777,98,5.51
+2022,Albertslund,Businesses,1758,111,6.31
+2023,Albertslund,Businesses,2027,202,9.97
+2024,Albertslund,Businesses,1879,225,11.97
+2025,Albertslund,Businesses,1611,265,16.45
+2026,Albertslund,Businesses,1465,342,23.34
+2018,Allerød,Businesses,683,11,1.61
+2019,Allerød,Businesses,695,11,1.58
+2020,Allerød,Businesses,257,6,2.33
+2021,Allerød,Businesses,304,10,3.29
+2022,Allerød,Businesses,290,13,4.48
+2023,Allerød,Businesses,346,51,14.74
+2024,Allerød,Businesses,618,200,32.36
+2025,Allerød,Businesses,1075,657,61.12
+2026,Allerød,Businesses,1547,1149,74.27
+2018,Assens,Businesses,481,2,0.42
+2019,Assens,Businesses,496,5,1.01
+2020,Assens,Businesses,415,5,1.2
+2021,Assens,Businesses,440,8,1.82
+2022,Assens,Businesses,504,20,3.97
+2023,Assens,Businesses,618,25,4.05
+2024,Assens,Businesses,829,46,5.55
+2025,Assens,Businesses,870,94,10.8
+2026,Assens,Businesses,978,182,18.61
+2018,Ballerup,Businesses,2180,28,1.28
+2019,Ballerup,Businesses,1958,35,1.79
+2020,Ballerup,Businesses,1936,31,1.6
+2021,Ballerup,Businesses,1211,41,3.39
+2022,Ballerup,Businesses,1196,75,6.27
+2023,Ballerup,Businesses,1251,89,7.11
+2024,Ballerup,Businesses,1241,136,10.96
+2025,Ballerup,Businesses,1251,205,16.39
+2026,Ballerup,Businesses,1203,249,20.7
+2018,Billund,Businesses,404,2,0.5
+2019,Billund,Businesses,402,5,1.24
+2020,Billund,Businesses,418,11,2.63
+2021,Billund,Businesses,390,23,5.9
+2022,Billund,Businesses,412,30,7.28
+2023,Billund,Businesses,427,60,14.05
+2024,Billund,Businesses,416,55,13.22
+2025,Billund,Businesses,437,112,25.63
+2026,Billund,Businesses,426,90,21.13
+2018,Bornholm,Businesses,376,3,0.8
+2019,Bornholm,Businesses,360,4,1.11
+2020,Bornholm,Businesses,367,2,0.54
+2021,Bornholm,Businesses,402,4,1.0
+2022,Bornholm,Businesses,473,6,1.27
+2023,Bornholm,Businesses,484,11,2.27
+2024,Bornholm,Businesses,479,13,2.71
+2025,Bornholm,Businesses,479,19,3.97
+2026,Bornholm,Businesses,555,47,8.47
+2018,Brøndby,Businesses,13085,43,0.33
+2019,Brøndby,Businesses,15745,65,0.41
+2020,Brøndby,Businesses,12208,215,1.76
+2021,Brøndby,Businesses,15855,996,6.28
+2022,Brøndby,Businesses,21374,2531,11.84
+2023,Brøndby,Businesses,27309,4304,15.76
+2024,Brøndby,Businesses,42289,7847,18.56
+2025,Brøndby,Businesses,47512,15481,32.58
+2026,Brøndby,Businesses,46403,29429,63.42
+2018,Brønderslev,Businesses,285,1,0.35
+2019,Brønderslev,Businesses,298,1,0.34
+2020,Brønderslev,Businesses,286,2,0.7
+2021,Brønderslev,Businesses,284,6,2.11
+2022,Brønderslev,Businesses,305,10,3.28
+2023,Brønderslev,Businesses,309,11,3.56
+2024,Brønderslev,Businesses,294,11,3.74
+2025,Brønderslev,Businesses,279,25,8.96
+2026,Brønderslev,Businesses,285,31,10.88
+2018,Dragør,Businesses,102,2,1.96
+2019,Dragør,Businesses,109,3,2.75
+2020,Dragør,Businesses,109,3,2.75
+2021,Dragør,Businesses,113,6,5.31
+2022,Dragør,Businesses,89,6,6.74
+2023,Dragør,Businesses,85,11,12.94
+2024,Dragør,Businesses,96,15,15.62
+2025,Dragør,Businesses,97,20,20.62
+2026,Dragør,Businesses,93,16,17.2
+2018,Egedal,Businesses,352,2,0.57
+2019,Egedal,Businesses,359,2,0.56
+2020,Egedal,Businesses,346,3,0.87
+2021,Egedal,Businesses,339,10,2.95
+2022,Egedal,Businesses,376,15,3.99
+2023,Egedal,Businesses,377,26,6.9
+2024,Egedal,Businesses,388,64,16.49
+2025,Egedal,Businesses,450,110,24.44
+2026,Egedal,Businesses,439,105,23.92
+2018,Esbjerg,Businesses,1815,13,0.72
+2019,Esbjerg,Businesses,1859,18,0.97
+2020,Esbjerg,Businesses,1855,22,1.19
+2021,Esbjerg,Businesses,1959,51,2.6
+2022,Esbjerg,Businesses,2012,71,3.53
+2023,Esbjerg,Businesses,2008,107,5.33
+2024,Esbjerg,Businesses,2005,156,7.78
+2025,Esbjerg,Businesses,2119,251,11.85
+2026,Esbjerg,Businesses,2106,347,16.48
+2018,Faaborg-Midtfyn,Businesses,579,4,0.69
+2019,Faaborg-Midtfyn,Businesses,611,5,0.82
+2020,Faaborg-Midtfyn,Businesses,601,8,1.33
+2021,Faaborg-Midtfyn,Businesses,585,9,1.54
+2022,Faaborg-Midtfyn,Businesses,602,14,2.33
+2023,Faaborg-Midtfyn,Businesses,585,16,2.74
+2024,Faaborg-Midtfyn,Businesses,594,21,3.54
+2025,Faaborg-Midtfyn,Businesses,658,37,5.62
+2026,Faaborg-Midtfyn,Businesses,842,80,9.5
+2018,Fanø,Businesses,35,1,2.86
+2019,Fanø,Businesses,31,1,3.23
+2020,Fanø,Businesses,38,0,0.0
+2021,Fanø,Businesses,32,0,0.0
+2022,Fanø,Businesses,31,0,0.0
+2023,Fanø,Businesses,29,0,0.0
+2024,Fanø,Businesses,26,0,0.0
+2025,Fanø,Businesses,30,1,3.33
+2026,Fanø,Businesses,33,1,3.03
+2018,Favrskov,Businesses,527,5,0.95
+2019,Favrskov,Businesses,514,5,0.97
+2020,Favrskov,Businesses,518,5,0.97
+2021,Favrskov,Businesses,544,10,1.84
+2022,Favrskov,Businesses,1043,26,2.49
+2023,Favrskov,Businesses,1249,42,3.36
+2024,Favrskov,Businesses,1235,77,6.23
+2025,Favrskov,Businesses,1295,159,12.28
+2026,Favrskov,Businesses,1186,217,18.3
+2018,Faxe,Businesses,332,4,1.2
+2019,Faxe,Businesses,323,5,1.55
+2020,Faxe,Businesses,341,3,0.88
+2021,Faxe,Businesses,343,5,1.46
+2022,Faxe,Businesses,369,9,2.44
+2023,Faxe,Businesses,401,20,4.99
+2024,Faxe,Businesses,424,32,7.55
+2025,Faxe,Businesses,466,33,7.08
+2026,Faxe,Businesses,539,49,9.09
+2018,Fredensborg,Businesses,538,14,2.6
+2019,Fredensborg,Businesses,534,14,2.62
+2020,Fredensborg,Businesses,543,12,2.21
+2021,Fredensborg,Businesses,551,21,3.81
+2022,Fredensborg,Businesses,562,31,5.52
+2023,Fredensborg,Businesses,600,72,12.0
+2024,Fredensborg,Businesses,498,69,13.86
+2025,Fredensborg,Businesses,471,92,19.53
+2026,Fredensborg,Businesses,454,110,24.23
+2018,Fredericia,Businesses,994,16,1.61
+2019,Fredericia,Businesses,889,15,1.69
+2020,Fredericia,Businesses,912,30,3.29
+2021,Fredericia,Businesses,1094,102,9.32
+2022,Fredericia,Businesses,1133,192,16.95
+2023,Fredericia,Businesses,1239,227,18.32
+2024,Fredericia,Businesses,1032,288,27.91
+2025,Fredericia,Businesses,1064,441,41.45
+2026,Fredericia,Businesses,1183,565,47.76
+2018,Frederiksberg,Businesses,684,14,2.05
+2019,Frederiksberg,Businesses,642,16,2.49
+2020,Frederiksberg,Businesses,596,27,4.53
+2021,Frederiksberg,Businesses,573,39,6.81
+2022,Frederiksberg,Businesses,557,48,8.62
+2023,Frederiksberg,Businesses,577,65,11.27
+2024,Frederiksberg,Businesses,668,84,12.57
+2025,Frederiksberg,Businesses,647,109,16.85
+2026,Frederiksberg,Businesses,610,139,22.79
+2018,Frederikshavn,Businesses,815,7,0.86
+2019,Frederikshavn,Businesses,744,5,0.67
+2020,Frederikshavn,Businesses,825,14,1.7
+2021,Frederikshavn,Businesses,982,40,4.07
+2022,Frederikshavn,Businesses,995,64,6.43
+2023,Frederikshavn,Businesses,874,57,6.52
+2024,Frederikshavn,Businesses,944,87,9.22
+2025,Frederikshavn,Businesses,1009,143,14.17
+2026,Frederikshavn,Businesses,1035,236,22.8
+2018,Frederikssund,Businesses,514,7,1.36
+2019,Frederikssund,Businesses,528,7,1.33
+2020,Frederikssund,Businesses,502,7,1.39
+2021,Frederikssund,Businesses,520,22,4.23
+2022,Frederikssund,Businesses,525,30,5.71
+2023,Frederikssund,Businesses,478,29,6.07
+2024,Frederikssund,Businesses,509,55,10.81
+2025,Frederikssund,Businesses,505,83,16.44
+2026,Frederikssund,Businesses,493,104,21.1
+2018,Furesø,Businesses,429,18,4.2
+2019,Furesø,Businesses,441,26,5.9
+2020,Furesø,Businesses,419,36,8.59
+2021,Furesø,Businesses,422,49,11.61
+2022,Furesø,Businesses,396,60,15.15
+2023,Furesø,Businesses,357,70,19.61
+2024,Furesø,Businesses,368,90,24.46
+2025,Furesø,Businesses,341,91,26.69
+2026,Furesø,Businesses,348,115,33.05
+2018,Gentofte,Businesses,1097,16,1.46
+2019,Gentofte,Businesses,1044,14,1.34
+2020,Gentofte,Businesses,955,18,1.88
+2021,Gentofte,Businesses,962,38,3.95
+2022,Gentofte,Businesses,1013,101,9.97
+2023,Gentofte,Businesses,961,208,21.64
+2024,Gentofte,Businesses,938,188,20.04
+2025,Gentofte,Businesses,806,159,19.73
+2026,Gentofte,Businesses,773,198,25.61
+2018,Gladsaxe,Businesses,9762,36,0.37
+2019,Gladsaxe,Businesses,10236,52,0.51
+2020,Gladsaxe,Businesses,15661,137,0.87
+2021,Gladsaxe,Businesses,11098,176,1.59
+2022,Gladsaxe,Businesses,10632,333,3.13
+2023,Gladsaxe,Businesses,9979,619,6.2
+2024,Gladsaxe,Businesses,8639,791,9.16
+2025,Gladsaxe,Businesses,10373,1176,11.34
+2026,Gladsaxe,Businesses,9307,2158,23.19
+2018,Glostrup,Businesses,2886,16,0.55
+2019,Glostrup,Businesses,2618,20,0.76
+2020,Glostrup,Businesses,3431,34,0.99
+2021,Glostrup,Businesses,3647,111,3.04
+2022,Glostrup,Businesses,3841,528,13.75
+2023,Glostrup,Businesses,4855,778,16.02
+2024,Glostrup,Businesses,815,91,11.17
+2025,Glostrup,Businesses,961,159,16.55
+2026,Glostrup,Businesses,1049,267,25.45
+2018,Greve,Businesses,562,32,5.69
+2019,Greve,Businesses,612,48,7.84
+2020,Greve,Businesses,602,25,4.15
+2021,Greve,Businesses,613,45,7.34
+2022,Greve,Businesses,607,56,9.23
+2023,Greve,Businesses,663,59,8.9
+2024,Greve,Businesses,661,85,12.86
+2025,Greve,Businesses,652,105,16.1
+2026,Greve,Businesses,648,145,22.38
+2018,Gribskov,Businesses,588,2,0.34
+2019,Gribskov,Businesses,524,2,0.38
+2020,Gribskov,Businesses,524,3,0.57
+2021,Gribskov,Businesses,479,11,2.3
+2022,Gribskov,Businesses,460,17,3.7
+2023,Gribskov,Businesses,436,19,4.36
+2024,Gribskov,Businesses,466,30,6.44
+2025,Gribskov,Businesses,445,36,8.09
+2026,Gribskov,Businesses,469,62,13.22
+2018,Guldborgsund,Businesses,738,3,0.41
+2019,Guldborgsund,Businesses,715,6,0.84
+2020,Guldborgsund,Businesses,744,8,1.08
+2021,Guldborgsund,Businesses,790,14,1.77
+2022,Guldborgsund,Businesses,852,21,2.46
+2023,Guldborgsund,Businesses,843,22,2.61
+2024,Guldborgsund,Businesses,859,31,3.61
+2025,Guldborgsund,Businesses,812,49,6.03
+2026,Guldborgsund,Businesses,854,68,7.96
+2018,Haderslev,Businesses,690,7,1.01
+2019,Haderslev,Businesses,718,9,1.25
+2020,Haderslev,Businesses,708,13,1.84
+2021,Haderslev,Businesses,736,27,3.67
+2022,Haderslev,Businesses,777,48,6.18
+2023,Haderslev,Businesses,789,37,4.69
+2024,Haderslev,Businesses,809,71,8.78
+2025,Haderslev,Businesses,835,91,10.9
+2026,Haderslev,Businesses,870,158,18.16
+2018,Halsnæs,Businesses,243,0,0.0
+2019,Halsnæs,Businesses,223,0,0.0
+2020,Halsnæs,Businesses,229,0,0.0
+2021,Halsnæs,Businesses,216,3,1.39
+2022,Halsnæs,Businesses,231,6,2.6
+2023,Halsnæs,Businesses,222,10,4.5
+2024,Halsnæs,Businesses,274,23,8.39
+2025,Halsnæs,Businesses,278,21,7.55
+2026,Halsnæs,Businesses,368,30,8.15
+2018,Hedensted,Businesses,1413,5,0.35
+2019,Hedensted,Businesses,1491,5,0.34
+2020,Hedensted,Businesses,1538,6,0.39
+2021,Hedensted,Businesses,1614,8,0.5
+2022,Hedensted,Businesses,1734,14,0.81
+2023,Hedensted,Businesses,1811,25,1.38
+2024,Hedensted,Businesses,1997,89,4.46
+2025,Hedensted,Businesses,2074,182,8.78
+2026,Hedensted,Businesses,2484,521,20.97
+2018,Hele landet,Businesses,245012,3301,1.35
+2019,Hele landet,Businesses,256899,3441,1.34
+2020,Hele landet,Businesses,271371,4578,1.69
+2021,Hele landet,Businesses,279247,8896,3.19
+2022,Hele landet,Businesses,291592,15681,5.38
+2023,Hele landet,Businesses,295408,24693,8.36
+2024,Hele landet,Businesses,302449,46885,15.5
+2025,Hele landet,Businesses,309884,84648,27.32
+2026,Hele landet,Businesses,319605,135851,42.51
+2018,Helsingør,Businesses,608,3,0.49
+2019,Helsingør,Businesses,637,3,0.47
+2020,Helsingør,Businesses,560,6,1.07
+2021,Helsingør,Businesses,535,17,3.18
+2022,Helsingør,Businesses,566,19,3.36
+2023,Helsingør,Businesses,567,33,5.82
+2024,Helsingør,Businesses,595,50,8.4
+2025,Helsingør,Businesses,611,78,12.77
+2026,Helsingør,Businesses,629,104,16.53
+2018,Herlev,Businesses,3517,26,0.74
+2019,Herlev,Businesses,3935,26,0.66
+2020,Herlev,Businesses,4235,45,1.06
+2021,Herlev,Businesses,4354,77,1.77
+2022,Herlev,Businesses,4609,150,3.25
+2023,Herlev,Businesses,4764,270,5.67
+2024,Herlev,Businesses,5810,912,15.7
+2025,Herlev,Businesses,5797,2404,41.47
+2026,Herlev,Businesses,7070,4589,64.91
+2018,Herning,Businesses,2460,17,0.69
+2019,Herning,Businesses,2331,12,0.51
+2020,Herning,Businesses,2392,23,0.96
+2021,Herning,Businesses,2637,57,2.16
+2022,Herning,Businesses,1887,77,4.08
+2023,Herning,Businesses,1974,104,5.27
+2024,Herning,Businesses,2090,178,8.52
+2025,Herning,Businesses,2289,361,15.77
+2026,Herning,Businesses,2372,461,19.44
+2018,Hillerød,Businesses,1405,26,1.85
+2019,Hillerød,Businesses,1627,42,2.58
+2020,Hillerød,Businesses,1850,53,2.86
+2021,Hillerød,Businesses,2105,195,9.26
+2022,Hillerød,Businesses,2243,242,10.79
+2023,Hillerød,Businesses,2136,281,13.16
+2024,Hillerød,Businesses,1959,421,21.49
+2025,Hillerød,Businesses,1585,261,16.47
+2026,Hillerød,Businesses,786,246,31.3
+2018,Hjørring,Businesses,1572,4,0.25
+2019,Hjørring,Businesses,2504,5,0.2
+2020,Hjørring,Businesses,3118,10,0.32
+2021,Hjørring,Businesses,3098,27,0.87
+2022,Hjørring,Businesses,3368,45,1.34
+2023,Hjørring,Businesses,3312,60,1.81
+2024,Hjørring,Businesses,3540,137,3.87
+2025,Hjørring,Businesses,3796,205,5.4
+2026,Hjørring,Businesses,3770,288,7.64
+2018,Holbæk,Businesses,877,13,1.48
+2019,Holbæk,Businesses,860,16,1.86
+2020,Holbæk,Businesses,875,24,2.74
+2021,Holbæk,Businesses,920,38,4.13
+2022,Holbæk,Businesses,950,59,6.21
+2023,Holbæk,Businesses,978,71,7.26
+2024,Holbæk,Businesses,928,107,11.53
+2025,Holbæk,Businesses,894,124,13.87
+2026,Holbæk,Businesses,879,144,16.38
+2018,Holstebro,Businesses,674,3,0.45
+2019,Holstebro,Businesses,667,4,0.6
+2020,Holstebro,Businesses,716,5,0.7
+2021,Holstebro,Businesses,742,20,2.7
+2022,Holstebro,Businesses,798,49,6.14
+2023,Holstebro,Businesses,811,53,6.54
+2024,Holstebro,Businesses,728,64,8.79
+2025,Holstebro,Businesses,730,92,12.6
+2026,Holstebro,Businesses,741,141,19.03
+2018,Horsens,Businesses,1117,11,0.98
+2019,Horsens,Businesses,1174,11,0.94
+2020,Horsens,Businesses,4881,26,0.53
+2021,Horsens,Businesses,5150,45,0.87
+2022,Horsens,Businesses,5996,72,1.2
+2023,Horsens,Businesses,6490,109,1.68
+2024,Horsens,Businesses,7537,274,3.64
+2025,Horsens,Businesses,7800,700,8.97
+2026,Horsens,Businesses,8153,1322,16.21
+2018,Hvidovre,Businesses,9315,127,1.36
+2019,Hvidovre,Businesses,9747,121,1.24
+2020,Hvidovre,Businesses,7124,250,3.51
+2021,Hvidovre,Businesses,10161,351,3.45
+2022,Hvidovre,Businesses,10066,543,5.39
+2023,Hvidovre,Businesses,10188,663,6.51
+2024,Hvidovre,Businesses,11573,1838,15.88
+2025,Hvidovre,Businesses,13371,5825,43.56
+2026,Hvidovre,Businesses,14817,8312,56.1
+2018,Høje-Taastrup,Businesses,14599,47,0.32
+2019,Høje-Taastrup,Businesses,15673,34,0.22
+2020,Høje-Taastrup,Businesses,18124,86,0.47
+2021,Høje-Taastrup,Businesses,19765,681,3.45
+2022,Høje-Taastrup,Businesses,20944,1569,7.49
+2023,Høje-Taastrup,Businesses,21700,2705,12.47
+2024,Høje-Taastrup,Businesses,24557,7591,30.91
+2025,Høje-Taastrup,Businesses,25992,11564,44.49
+2026,Høje-Taastrup,Businesses,32525,18007,55.36
+2018,Hørsholm,Businesses,948,4,0.42
+2019,Hørsholm,Businesses,1478,6,0.41
+2020,Hørsholm,Businesses,1836,13,0.71
+2021,Hørsholm,Businesses,2480,29,1.17
+2022,Hørsholm,Businesses,3012,90,2.99
+2023,Hørsholm,Businesses,3079,162,5.26
+2024,Hørsholm,Businesses,4044,313,7.74
+2025,Hørsholm,Businesses,2737,369,13.48
+2026,Hørsholm,Businesses,4147,731,17.63
+2018,Ikast-Brande,Businesses,3762,7,0.19
+2019,Ikast-Brande,Businesses,4280,12,0.28
+2020,Ikast-Brande,Businesses,1308,36,2.75
+2021,Ikast-Brande,Businesses,1338,73,5.46
+2022,Ikast-Brande,Businesses,1650,88,5.33
+2023,Ikast-Brande,Businesses,1822,153,8.4
+2024,Ikast-Brande,Businesses,2028,240,11.83
+2025,Ikast-Brande,Businesses,2052,324,15.79
+2026,Ikast-Brande,Businesses,2238,632,28.24
+2018,Ishøj,Businesses,301,2,0.66
+2019,Ishøj,Businesses,305,1,0.33
+2020,Ishøj,Businesses,337,7,2.08
+2021,Ishøj,Businesses,350,29,8.29
+2022,Ishøj,Businesses,352,38,10.8
+2023,Ishøj,Businesses,349,41,11.75
+2024,Ishøj,Businesses,332,61,18.37
+2025,Ishøj,Businesses,360,97,26.94
+2026,Ishøj,Businesses,308,108,35.06
+2018,Jammerbugt,Businesses,510,28,5.49
+2019,Jammerbugt,Businesses,498,29,5.82
+2020,Jammerbugt,Businesses,440,26,5.91
+2021,Jammerbugt,Businesses,421,16,3.8
+2022,Jammerbugt,Businesses,452,21,4.65
+2023,Jammerbugt,Businesses,441,31,7.03
+2024,Jammerbugt,Businesses,471,38,8.07
+2025,Jammerbugt,Businesses,534,64,11.99
+2026,Jammerbugt,Businesses,593,87,14.67
+2018,Kalundborg,Businesses,621,2,0.32
+2019,Kalundborg,Businesses,590,3,0.51
+2020,Kalundborg,Businesses,602,4,0.66
+2021,Kalundborg,Businesses,653,11,1.68
+2022,Kalundborg,Businesses,650,11,1.69
+2023,Kalundborg,Businesses,666,22,3.3
+2024,Kalundborg,Businesses,710,27,3.8
+2025,Kalundborg,Businesses,773,42,5.43
+2026,Kalundborg,Businesses,749,73,9.75
+2018,Kerteminde,Businesses,417,3,0.72
+2019,Kerteminde,Businesses,337,4,1.19
+2020,Kerteminde,Businesses,291,4,1.37
+2021,Kerteminde,Businesses,266,4,1.5
+2022,Kerteminde,Businesses,262,6,2.29
+2023,Kerteminde,Businesses,291,10,3.44
+2024,Kerteminde,Businesses,319,19,5.96
+2025,Kerteminde,Businesses,281,24,8.54
+2026,Kerteminde,Businesses,265,37,13.96
+2018,Kolding,Businesses,2631,8,0.3
+2019,Kolding,Businesses,3038,11,0.36
+2020,Kolding,Businesses,2783,21,0.75
+2021,Kolding,Businesses,2438,61,2.5
+2022,Kolding,Businesses,2145,82,3.82
+2023,Kolding,Businesses,2299,70,3.04
+2024,Kolding,Businesses,2110,137,6.49
+2025,Kolding,Businesses,2134,261,12.23
+2026,Kolding,Businesses,1930,394,20.41
+2018,København,Businesses,42403,2026,4.78
+2019,København,Businesses,42223,1992,4.72
+2020,København,Businesses,46366,2142,4.62
+2021,København,Businesses,44300,2460,5.55
+2022,København,Businesses,44240,3519,7.95
+2023,København,Businesses,44055,5455,12.38
+2024,København,Businesses,47061,11296,24.0
+2025,København,Businesses,48876,18473,37.8
+2026,København,Businesses,49424,27544,55.73
+2018,Køge,Businesses,993,6,0.6
+2019,Køge,Businesses,924,7,0.76
+2020,Køge,Businesses,911,19,2.09
+2021,Køge,Businesses,960,36,3.75
+2022,Køge,Businesses,1023,94,9.19
+2023,Køge,Businesses,967,95,9.82
+2024,Køge,Businesses,996,115,11.55
+2025,Køge,Businesses,1258,404,32.11
+2026,Køge,Businesses,1367,549,40.16
+2018,Langeland,Businesses,120,3,2.5
+2019,Langeland,Businesses,131,2,1.53
+2020,Langeland,Businesses,137,5,3.65
+2021,Langeland,Businesses,151,7,4.64
+2022,Langeland,Businesses,152,8,5.26
+2023,Langeland,Businesses,161,8,4.97
+2024,Langeland,Businesses,149,5,3.36
+2025,Langeland,Businesses,147,6,4.08
+2026,Langeland,Businesses,140,7,5.0
+2018,Lejre,Businesses,319,2,0.63
+2019,Lejre,Businesses,333,3,0.9
+2020,Lejre,Businesses,312,5,1.6
+2021,Lejre,Businesses,341,6,1.76
+2022,Lejre,Businesses,341,12,3.52
+2023,Lejre,Businesses,333,33,9.91
+2024,Lejre,Businesses,356,42,11.8
+2025,Lejre,Businesses,392,61,15.56
+2026,Lejre,Businesses,428,87,20.33
+2018,Lemvig,Businesses,245,2,0.82
+2019,Lemvig,Businesses,248,4,1.61
+2020,Lemvig,Businesses,241,3,1.24
+2021,Lemvig,Businesses,244,3,1.23
+2022,Lemvig,Businesses,272,27,9.93
+2023,Lemvig,Businesses,278,41,14.75
+2024,Lemvig,Businesses,296,45,15.2
+2025,Lemvig,Businesses,302,60,19.87
+2026,Lemvig,Businesses,334,74,22.16
+2018,Lolland,Businesses,379,1,0.26
+2019,Lolland,Businesses,389,1,0.26
+2020,Lolland,Businesses,409,1,0.24
+2021,Lolland,Businesses,404,1,0.25
+2022,Lolland,Businesses,395,7,1.77
+2023,Lolland,Businesses,395,8,2.03
+2024,Lolland,Businesses,387,20,5.17
+2025,Lolland,Businesses,464,36,7.76
+2026,Lolland,Businesses,423,50,11.82
+2018,Lyngby-Taarbæk,Businesses,1317,34,2.58
+2019,Lyngby-Taarbæk,Businesses,1331,28,2.1
+2020,Lyngby-Taarbæk,Businesses,1660,46,2.77
+2021,Lyngby-Taarbæk,Businesses,1719,86,5.0
+2022,Lyngby-Taarbæk,Businesses,1896,98,5.17
+2023,Lyngby-Taarbæk,Businesses,1859,107,5.76
+2024,Lyngby-Taarbæk,Businesses,2334,202,8.65
+2025,Lyngby-Taarbæk,Businesses,1826,225,12.32
+2026,Lyngby-Taarbæk,Businesses,1678,229,13.65
+2018,Læsø,Businesses,33,10,30.3
+2019,Læsø,Businesses,30,10,33.33
+2020,Læsø,Businesses,33,8,24.24
+2021,Læsø,Businesses,44,23,52.27
+2022,Læsø,Businesses,46,24,52.17
+2023,Læsø,Businesses,44,25,56.82
+2024,Læsø,Businesses,44,23,52.27
+2025,Læsø,Businesses,51,21,41.18
+2026,Læsø,Businesses,47,21,44.68
+2018,Mariagerfjord,Businesses,530,6,1.13
+2019,Mariagerfjord,Businesses,494,6,1.21
+2020,Mariagerfjord,Businesses,536,11,2.05
+2021,Mariagerfjord,Businesses,535,15,2.8
+2022,Mariagerfjord,Businesses,563,20,3.55
+2023,Mariagerfjord,Businesses,568,29,5.11
+2024,Mariagerfjord,Businesses,586,40,6.83
+2025,Mariagerfjord,Businesses,584,66,11.3
+2026,Mariagerfjord,Businesses,620,105,16.94
+2018,Middelfart,Businesses,960,4,0.42
+2019,Middelfart,Businesses,1063,7,0.66
+2020,Middelfart,Businesses,1467,9,0.61
+2021,Middelfart,Businesses,1990,39,1.96
+2022,Middelfart,Businesses,3045,89,2.92
+2023,Middelfart,Businesses,3198,165,5.16
+2024,Middelfart,Businesses,5000,348,6.96
+2025,Middelfart,Businesses,3914,400,10.22
+2026,Middelfart,Businesses,526,137,26.05
+2018,Morsø,Businesses,2501,125,5.0
+2019,Morsø,Businesses,2895,120,4.15
+2020,Morsø,Businesses,3305,129,3.9
+2021,Morsø,Businesses,3917,121,3.09
+2022,Morsø,Businesses,5602,183,3.27
+2023,Morsø,Businesses,6927,259,3.74
+2024,Morsø,Businesses,6855,428,6.24
+2025,Morsø,Businesses,6605,793,12.01
+2026,Morsø,Businesses,6510,1639,25.18
+2018,Norddjurs,Businesses,638,1,0.16
+2019,Norddjurs,Businesses,575,0,0.0
+2020,Norddjurs,Businesses,547,4,0.73
+2021,Norddjurs,Businesses,592,13,2.2
+2022,Norddjurs,Businesses,628,20,3.18
+2023,Norddjurs,Businesses,639,40,6.26
+2024,Norddjurs,Businesses,636,37,5.82
+2025,Norddjurs,Businesses,644,59,9.16
+2026,Norddjurs,Businesses,670,77,11.49
+2018,Nordfyns,Businesses,271,3,1.11
+2019,Nordfyns,Businesses,273,2,0.73
+2020,Nordfyns,Businesses,249,2,0.8
+2021,Nordfyns,Businesses,270,3,1.11
+2022,Nordfyns,Businesses,298,8,2.68
+2023,Nordfyns,Businesses,281,11,3.91
+2024,Nordfyns,Businesses,276,16,5.8
+2025,Nordfyns,Businesses,446,76,17.04
+2026,Nordfyns,Businesses,471,102,21.66
+2018,Nyborg,Businesses,220,0,0.0
+2019,Nyborg,Businesses,237,0,0.0
+2020,Nyborg,Businesses,230,0,0.0
+2021,Nyborg,Businesses,246,2,0.81
+2022,Nyborg,Businesses,267,9,3.37
+2023,Nyborg,Businesses,292,14,4.79
+2024,Nyborg,Businesses,323,46,14.24
+2025,Nyborg,Businesses,353,67,18.98
+2026,Nyborg,Businesses,372,85,22.85
+2018,Næstved,Businesses,1112,4,0.36
+2019,Næstved,Businesses,1172,3,0.26
+2020,Næstved,Businesses,1157,10,0.86
+2021,Næstved,Businesses,1238,31,2.5
+2022,Næstved,Businesses,1189,90,7.57
+2023,Næstved,Businesses,1200,139,11.58
+2024,Næstved,Businesses,1185,147,12.41
+2025,Næstved,Businesses,1242,164,13.2
+2026,Næstved,Businesses,1355,285,21.03
+2018,Odder,Businesses,218,3,1.38
+2019,Odder,Businesses,237,4,1.69
+2020,Odder,Businesses,241,9,3.73
+2021,Odder,Businesses,241,13,5.39
+2022,Odder,Businesses,240,12,5.0
+2023,Odder,Businesses,227,16,7.05
+2024,Odder,Businesses,229,27,11.79
+2025,Odder,Businesses,214,29,13.55
+2026,Odder,Businesses,222,40,18.02
+2018,Odense,Businesses,3651,32,0.88
+2019,Odense,Businesses,4268,35,0.82
+2020,Odense,Businesses,5464,60,1.1
+2021,Odense,Businesses,6047,214,3.54
+2022,Odense,Businesses,6262,373,5.96
+2023,Odense,Businesses,6911,627,9.07
+2024,Odense,Businesses,6842,791,11.56
+2025,Odense,Businesses,5871,955,16.27
+2026,Odense,Businesses,6063,1424,23.49
+2018,Odsherred,Businesses,403,7,1.74
+2019,Odsherred,Businesses,386,5,1.3
+2020,Odsherred,Businesses,404,8,1.98
+2021,Odsherred,Businesses,411,17,4.14
+2022,Odsherred,Businesses,410,17,4.15
+2023,Odsherred,Businesses,416,19,4.57
+2024,Odsherred,Businesses,422,26,6.16
+2025,Odsherred,Businesses,440,38,8.64
+2026,Odsherred,Businesses,447,49,10.96
+2018,Randers,Businesses,1083,24,2.22
+2019,Randers,Businesses,1145,22,1.92
+2020,Randers,Businesses,1115,27,2.42
+2021,Randers,Businesses,1227,45,3.67
+2022,Randers,Businesses,1227,88,7.17
+2023,Randers,Businesses,1277,114,8.93
+2024,Randers,Businesses,1280,110,8.59
+2025,Randers,Businesses,1276,152,11.91
+2026,Randers,Businesses,1314,213,16.21
+2018,Rebild,Businesses,771,4,0.52
+2019,Rebild,Businesses,890,3,0.34
+2020,Rebild,Businesses,955,2,0.21
+2021,Rebild,Businesses,996,6,0.6
+2022,Rebild,Businesses,1089,10,0.92
+2023,Rebild,Businesses,1125,30,2.67
+2024,Rebild,Businesses,1103,49,4.44
+2025,Rebild,Businesses,1095,77,7.03
+2026,Rebild,Businesses,1088,117,10.75
+2018,Ringkøbing-Skjern,Businesses,822,6,0.73
+2019,Ringkøbing-Skjern,Businesses,807,7,0.87
+2020,Ringkøbing-Skjern,Businesses,897,10,1.11
+2021,Ringkøbing-Skjern,Businesses,967,31,3.21
+2022,Ringkøbing-Skjern,Businesses,996,49,4.92
+2023,Ringkøbing-Skjern,Businesses,982,83,8.45
+2024,Ringkøbing-Skjern,Businesses,963,111,11.53
+2025,Ringkøbing-Skjern,Businesses,936,146,15.6
+2026,Ringkøbing-Skjern,Businesses,989,219,22.14
+2018,Ringsted,Businesses,431,6,1.39
+2019,Ringsted,Businesses,443,10,2.26
+2020,Ringsted,Businesses,466,18,3.86
+2021,Ringsted,Businesses,460,31,6.74
+2022,Ringsted,Businesses,592,40,6.76
+2023,Ringsted,Businesses,583,41,7.03
+2024,Ringsted,Businesses,544,64,11.76
+2025,Ringsted,Businesses,502,70,13.94
+2026,Ringsted,Businesses,528,83,15.72
+2018,Roskilde,Businesses,1097,9,0.82
+2019,Roskilde,Businesses,1114,16,1.44
+2020,Roskilde,Businesses,1111,18,1.62
+2021,Roskilde,Businesses,1139,41,3.6
+2022,Roskilde,Businesses,1193,53,4.44
+2023,Roskilde,Businesses,1235,75,6.07
+2024,Roskilde,Businesses,1232,102,8.28
+2025,Roskilde,Businesses,1252,135,10.78
+2026,Roskilde,Businesses,1314,187,14.23
+2018,Rudersdal,Businesses,35651,44,0.12
+2019,Rudersdal,Businesses,40927,38,0.09
+2020,Rudersdal,Businesses,44492,129,0.29
+2021,Rudersdal,Businesses,44575,594,1.33
+2022,Rudersdal,Businesses,38485,1077,2.8
+2023,Rudersdal,Businesses,28729,1779,6.19
+2024,Rudersdal,Businesses,19042,3509,18.43
+2025,Rudersdal,Businesses,15915,5395,33.9
+2026,Rudersdal,Businesses,15335,7882,51.4
+2018,Rødovre,Businesses,604,9,1.49
+2019,Rødovre,Businesses,590,8,1.36
+2020,Rødovre,Businesses,548,10,1.82
+2021,Rødovre,Businesses,596,21,3.52
+2022,Rødovre,Businesses,673,32,4.75
+2023,Rødovre,Businesses,679,53,7.81
+2024,Rødovre,Businesses,685,69,10.07
+2025,Rødovre,Businesses,656,80,12.2
+2026,Rødovre,Businesses,594,104,17.51
+2018,Samsø,Businesses,50,3,6.0
+2019,Samsø,Businesses,49,2,4.08
+2020,Samsø,Businesses,53,5,9.43
+2021,Samsø,Businesses,51,7,13.73
+2022,Samsø,Businesses,63,13,20.63
+2023,Samsø,Businesses,58,14,24.14
+2024,Samsø,Businesses,67,22,32.84
+2025,Samsø,Businesses,62,23,37.1
+2026,Samsø,Businesses,78,36,46.15
+2018,Silkeborg,Businesses,25471,48,0.19
+2019,Silkeborg,Businesses,23934,118,0.49
+2020,Silkeborg,Businesses,22634,216,0.95
+2021,Silkeborg,Businesses,23718,391,1.65
+2022,Silkeborg,Businesses,27881,530,1.9
+2023,Silkeborg,Businesses,30108,954,3.17
+2024,Silkeborg,Businesses,24152,1802,7.46
+2025,Silkeborg,Businesses,24115,6264,25.98
+2026,Silkeborg,Businesses,27259,10952,40.18
+2018,Skanderborg,Businesses,742,10,1.35
+2019,Skanderborg,Businesses,713,10,1.4
+2020,Skanderborg,Businesses,710,11,1.55
+2021,Skanderborg,Businesses,732,41,5.6
+2022,Skanderborg,Businesses,762,43,5.64
+2023,Skanderborg,Businesses,794,76,9.57
+2024,Skanderborg,Businesses,796,87,10.93
+2025,Skanderborg,Businesses,798,127,15.91
+2026,Skanderborg,Businesses,821,197,24.0
+2018,Skive,Businesses,533,2,0.38
+2019,Skive,Businesses,544,4,0.74
+2020,Skive,Businesses,533,6,1.13
+2021,Skive,Businesses,544,16,2.94
+2022,Skive,Businesses,580,28,4.83
+2023,Skive,Businesses,534,29,5.43
+2024,Skive,Businesses,557,37,6.64
+2025,Skive,Businesses,741,60,8.1
+2026,Skive,Businesses,609,117,19.21
+2018,Slagelse,Businesses,951,6,0.63
+2019,Slagelse,Businesses,994,7,0.7
+2020,Slagelse,Businesses,959,12,1.25
+2021,Slagelse,Businesses,1085,31,2.86
+2022,Slagelse,Businesses,1065,49,4.6
+2023,Slagelse,Businesses,1030,59,5.73
+2024,Slagelse,Businesses,1015,79,7.78
+2025,Slagelse,Businesses,1009,112,11.1
+2026,Slagelse,Businesses,1023,159,15.54
+2018,Solrød,Businesses,206,2,0.97
+2019,Solrød,Businesses,220,1,0.45
+2020,Solrød,Businesses,192,1,0.52
+2021,Solrød,Businesses,189,5,2.65
+2022,Solrød,Businesses,186,7,3.76
+2023,Solrød,Businesses,190,12,6.32
+2024,Solrød,Businesses,203,18,8.87
+2025,Solrød,Businesses,186,28,15.05
+2026,Solrød,Businesses,200,39,19.5
+2018,Sorø,Businesses,448,1,0.22
+2019,Sorø,Businesses,425,1,0.24
+2020,Sorø,Businesses,437,2,0.46
+2021,Sorø,Businesses,482,9,1.87
+2022,Sorø,Businesses,563,28,4.97
+2023,Sorø,Businesses,613,32,5.22
+2024,Sorø,Businesses,610,59,9.67
+2025,Sorø,Businesses,644,104,16.15
+2026,Sorø,Businesses,648,126,19.44
+2018,Stevns,Businesses,208,2,0.96
+2019,Stevns,Businesses,200,3,1.5
+2020,Stevns,Businesses,199,3,1.51
+2021,Stevns,Businesses,220,3,1.36
+2022,Stevns,Businesses,225,6,2.67
+2023,Stevns,Businesses,225,14,6.22
+2024,Stevns,Businesses,248,18,7.26
+2025,Stevns,Businesses,268,23,8.58
+2026,Stevns,Businesses,271,31,11.44
+2018,Struer,Businesses,381,2,0.52
+2019,Struer,Businesses,387,3,0.78
+2020,Struer,Businesses,418,4,0.96
+2021,Struer,Businesses,441,11,2.49
+2022,Struer,Businesses,428,14,3.27
+2023,Struer,Businesses,446,25,5.61
+2024,Struer,Businesses,473,34,7.19
+2025,Struer,Businesses,416,56,13.46
+2026,Struer,Businesses,473,71,15.01
+2018,Svendborg,Businesses,587,4,0.68
+2019,Svendborg,Businesses,599,6,1.0
+2020,Svendborg,Businesses,602,8,1.33
+2021,Svendborg,Businesses,654,16,2.45
+2022,Svendborg,Businesses,682,31,4.55
+2023,Svendborg,Businesses,672,33,4.91
+2024,Svendborg,Businesses,674,44,6.53
+2025,Svendborg,Businesses,701,82,11.7
+2026,Svendborg,Businesses,687,112,16.3
+2018,Syddjurs,Businesses,364,3,0.82
+2019,Syddjurs,Businesses,354,4,1.13
+2020,Syddjurs,Businesses,345,5,1.45
+2021,Syddjurs,Businesses,326,5,1.53
+2022,Syddjurs,Businesses,349,6,1.72
+2023,Syddjurs,Businesses,362,14,3.87
+2024,Syddjurs,Businesses,337,22,6.53
+2025,Syddjurs,Businesses,355,30,8.45
+2026,Syddjurs,Businesses,347,40,11.53
+2018,Sønderborg,Businesses,806,12,1.49
+2019,Sønderborg,Businesses,786,10,1.27
+2020,Sønderborg,Businesses,756,11,1.46
+2021,Sønderborg,Businesses,826,24,2.91
+2022,Sønderborg,Businesses,949,48,5.06
+2023,Sønderborg,Businesses,944,61,6.46
+2024,Sønderborg,Businesses,893,70,7.84
+2025,Sønderborg,Businesses,963,110,11.42
+2026,Sønderborg,Businesses,1078,189,17.53
+2018,Thisted,Businesses,641,10,1.56
+2019,Thisted,Businesses,695,13,1.87
+2020,Thisted,Businesses,694,12,1.73
+2021,Thisted,Businesses,702,24,3.42
+2022,Thisted,Businesses,692,37,5.35
+2023,Thisted,Businesses,711,60,8.44
+2024,Thisted,Businesses,706,61,8.64
+2025,Thisted,Businesses,688,78,11.34
+2026,Thisted,Businesses,688,126,18.31
+2018,Tårnby,Businesses,614,11,1.79
+2019,Tårnby,Businesses,575,17,2.96
+2020,Tårnby,Businesses,881,14,1.59
+2021,Tårnby,Businesses,582,48,8.25
+2022,Tårnby,Businesses,604,59,9.77
+2023,Tårnby,Businesses,608,73,12.01
+2024,Tårnby,Businesses,556,101,18.17
+2025,Tårnby,Businesses,592,116,19.59
+2026,Tårnby,Businesses,593,132,22.26
+2018,Tønder,Businesses,626,1,0.16
+2019,Tønder,Businesses,597,1,0.17
+2020,Tønder,Businesses,606,2,0.33
+2021,Tønder,Businesses,555,14,2.52
+2022,Tønder,Businesses,528,30,5.68
+2023,Tønder,Businesses,494,34,6.88
+2024,Tønder,Businesses,495,36,7.27
+2025,Tønder,Businesses,523,64,12.24
+2026,Tønder,Businesses,523,103,19.69
+2018,Vallensbæk,Businesses,188,1,0.53
+2019,Vallensbæk,Businesses,192,1,0.52
+2020,Vallensbæk,Businesses,148,2,1.35
+2021,Vallensbæk,Businesses,159,9,5.66
+2022,Vallensbæk,Businesses,166,8,4.82
+2023,Vallensbæk,Businesses,216,14,6.48
+2024,Vallensbæk,Businesses,246,21,8.54
+2025,Vallensbæk,Businesses,143,33,23.08
+2026,Vallensbæk,Businesses,133,37,27.82
+2018,Varde,Businesses,539,0,0.0
+2019,Varde,Businesses,565,1,0.18
+2020,Varde,Businesses,595,3,0.5
+2021,Varde,Businesses,579,12,2.07
+2022,Varde,Businesses,610,17,2.79
+2023,Varde,Businesses,592,24,4.05
+2024,Varde,Businesses,584,29,4.97
+2025,Varde,Businesses,570,60,10.53
+2026,Varde,Businesses,595,92,15.46
+2018,Vejen,Businesses,663,10,1.51
+2019,Vejen,Businesses,657,7,1.07
+2020,Vejen,Businesses,708,8,1.13
+2021,Vejen,Businesses,775,15,1.94
+2022,Vejen,Businesses,801,31,3.87
+2023,Vejen,Businesses,767,35,4.56
+2024,Vejen,Businesses,780,57,7.31
+2025,Vejen,Businesses,776,79,10.18
+2026,Vejen,Businesses,815,116,14.23
+2018,Vejle,Businesses,1875,13,0.69
+2019,Vejle,Businesses,1745,13,0.74
+2020,Vejle,Businesses,1801,19,1.05
+2021,Vejle,Businesses,1988,84,4.23
+2022,Vejle,Businesses,2085,126,6.04
+2023,Vejle,Businesses,1998,142,7.11
+2024,Vejle,Businesses,1965,230,11.7
+2025,Vejle,Businesses,2071,373,18.01
+2026,Vejle,Businesses,2052,450,21.93
+2018,Vesthimmerlands,Businesses,526,6,1.14
+2019,Vesthimmerlands,Businesses,586,7,1.19
+2020,Vesthimmerlands,Businesses,640,8,1.25
+2021,Vesthimmerlands,Businesses,679,18,2.65
+2022,Vesthimmerlands,Businesses,591,22,3.72
+2023,Vesthimmerlands,Businesses,562,17,3.02
+2024,Vesthimmerlands,Businesses,555,29,5.23
+2025,Vesthimmerlands,Businesses,566,60,10.6
+2026,Vesthimmerlands,Businesses,522,89,17.05
+2018,Viborg,Businesses,1894,13,0.69
+2019,Viborg,Businesses,2629,9,0.34
+2020,Viborg,Businesses,3135,12,0.38
+2021,Viborg,Businesses,3784,51,1.35
+2022,Viborg,Businesses,3533,86,2.43
+2023,Viborg,Businesses,3268,119,3.64
+2024,Viborg,Businesses,3565,204,5.72
+2025,Viborg,Businesses,3507,443,12.63
+2026,Viborg,Businesses,3414,702,20.56
+2018,Vordingborg,Businesses,639,4,0.63
+2019,Vordingborg,Businesses,701,3,0.43
+2020,Vordingborg,Businesses,752,5,0.66
+2021,Vordingborg,Businesses,791,12,1.52
+2022,Vordingborg,Businesses,722,15,2.08
+2023,Vordingborg,Businesses,577,19,3.29
+2024,Vordingborg,Businesses,487,25,5.13
+2025,Vordingborg,Businesses,490,37,7.55
+2026,Vordingborg,Businesses,512,53,10.35
+2018,Ærø,Businesses,59,0,0.0
+2019,Ærø,Businesses,63,0,0.0
+2020,Ærø,Businesses,63,1,1.59
+2021,Ærø,Businesses,64,2,3.12
+2022,Ærø,Businesses,68,3,4.41
+2023,Ærø,Businesses,70,4,5.71
+2024,Ærø,Businesses,66,4,6.06
+2025,Ærø,Businesses,72,6,8.33
+2026,Ærø,Businesses,71,6,8.45
+2018,Aabenraa,Households,29012,34,0.12
+2019,Aabenraa,Households,29712,45,0.15
+2020,Aabenraa,Households,30158,74,0.25
+2021,Aabenraa,Households,30701,165,0.54
+2022,Aabenraa,Households,31180,420,1.35
+2023,Aabenraa,Households,31406,726,2.31
+2024,Aabenraa,Households,31628,1359,4.3
+2025,Aabenraa,Households,32121,2543,7.92
+2026,Aabenraa,Households,32585,4159,12.76
+2018,Aalborg,Households,81518,188,0.23
+2019,Aalborg,Households,84002,212,0.25
+2020,Aalborg,Households,85710,336,0.39
+2021,Aalborg,Households,88385,662,0.75
+2022,Aalborg,Households,90741,1503,1.66
+2023,Aalborg,Households,91178,2785,3.05
+2024,Aalborg,Households,92107,5403,5.87
+2025,Aalborg,Households,93215,9508,10.2
+2026,Aalborg,Households,94576,15340,16.22
+2018,Aarhus,Households,109020,332,0.3
+2019,Aarhus,Households,112100,392,0.35
+2020,Aarhus,Households,114395,716,0.63
+2021,Aarhus,Households,118415,1472,1.24
+2022,Aarhus,Households,121602,3127,2.57
+2023,Aarhus,Households,122159,5365,4.39
+2024,Aarhus,Households,123410,9524,7.72
+2025,Aarhus,Households,124542,15885,12.75
+2026,Aarhus,Households,126095,24112,19.12
+2018,Albertslund,Households,8888,9,0.1
+2019,Albertslund,Households,9128,13,0.14
+2020,Albertslund,Households,9224,29,0.31
+2021,Albertslund,Households,9409,60,0.64
+2022,Albertslund,Households,9666,143,1.48
+2023,Albertslund,Households,9660,266,2.75
+2024,Albertslund,Households,9707,468,4.82
+2025,Albertslund,Households,9912,795,8.02
+2026,Albertslund,Households,10409,1325,12.73
+2018,Allerød,Households,10752,63,0.59
+2019,Allerød,Households,11066,80,0.72
+2020,Allerød,Households,11224,111,0.99
+2021,Allerød,Households,11457,230,2.01
+2022,Allerød,Households,11640,446,3.83
+2023,Allerød,Households,11632,738,6.34
+2024,Allerød,Households,11702,1187,10.14
+2025,Allerød,Households,11794,1732,14.69
+2026,Allerød,Households,11950,2526,21.14
+2018,Assens,Households,20381,29,0.14
+2019,Assens,Households,20684,36,0.17
+2020,Assens,Households,21114,56,0.27
+2021,Assens,Households,21639,110,0.51
+2022,Assens,Households,22131,308,1.39
+2023,Assens,Households,21967,531,2.42
+2024,Assens,Households,22028,972,4.41
+2025,Assens,Households,22205,1783,8.03
+2026,Assens,Households,22458,2914,12.98
+2018,Ballerup,Households,17298,42,0.24
+2019,Ballerup,Households,17629,48,0.27
+2020,Ballerup,Households,17891,81,0.45
+2021,Ballerup,Households,18362,194,1.06
+2022,Ballerup,Households,18563,389,2.1
+2023,Ballerup,Households,18683,702,3.76
+2024,Ballerup,Households,19085,1208,6.33
+2025,Ballerup,Households,19488,2006,10.29
+2026,Ballerup,Households,19782,3068,15.51
+2018,Billund,Households,12917,11,0.09
+2019,Billund,Households,13249,23,0.17
+2020,Billund,Households,13540,43,0.32
+2021,Billund,Households,13748,81,0.59
+2022,Billund,Households,14002,212,1.51
+2023,Billund,Households,14131,386,2.73
+2024,Billund,Households,14231,714,5.02
+2025,Billund,Households,14370,1396,9.71
+2026,Billund,Households,14516,2186,15.06
+2018,Bornholm,Households,17237,21,0.12
+2019,Bornholm,Households,17553,30,0.17
+2020,Bornholm,Households,18080,53,0.29
+2021,Bornholm,Households,18688,122,0.65
+2022,Bornholm,Households,19090,263,1.38
+2023,Bornholm,Households,19143,440,2.3
+2024,Bornholm,Households,19189,732,3.81
+2025,Bornholm,Households,19302,1154,5.98
+2026,Bornholm,Households,19463,1664,8.55
+2018,Brøndby,Households,11920,20,0.17
+2019,Brøndby,Households,12098,24,0.2
+2020,Brøndby,Households,12262,46,0.38
+2021,Brøndby,Households,12607,89,0.71
+2022,Brøndby,Households,12976,199,1.53
+2023,Brøndby,Households,13328,391,2.93
+2024,Brøndby,Households,13693,711,5.19
+2025,Brøndby,Households,13991,1217,8.7
+2026,Brøndby,Households,14329,1953,13.63
+2018,Brønderslev,Households,17207,34,0.2
+2019,Brønderslev,Households,17627,39,0.22
+2020,Brønderslev,Households,17943,53,0.3
+2021,Brønderslev,Households,18296,120,0.66
+2022,Brønderslev,Households,18812,247,1.31
+2023,Brønderslev,Households,18980,478,2.52
+2024,Brønderslev,Households,19132,918,4.8
+2025,Brønderslev,Households,19407,1663,8.57
+2026,Brønderslev,Households,19750,2815,14.25
+2018,Dragør,Households,5834,35,0.6
+2019,Dragør,Households,5899,34,0.58
+2020,Dragør,Households,5946,57,0.96
+2021,Dragør,Households,6065,112,1.85
+2022,Dragør,Households,6130,244,3.98
+2023,Dragør,Households,6167,405,6.57
+2024,Dragør,Households,6161,618,10.03
+2025,Dragør,Households,6100,885,14.51
+2026,Dragør,Households,6136,1219,19.87
+2018,Egedal,Households,19263,62,0.32
+2019,Egedal,Households,19769,79,0.4
+2020,Egedal,Households,20010,134,0.67
+2021,Egedal,Households,20473,263,1.28
+2022,Egedal,Households,20964,578,2.76
+2023,Egedal,Households,21173,1054,4.98
+2024,Egedal,Households,21352,1780,8.34
+2025,Egedal,Households,21577,2792,12.94
+2026,Egedal,Households,21847,4202,19.23
+2018,Esbjerg,Households,49292,59,0.12
+2019,Esbjerg,Households,50436,69,0.14
+2020,Esbjerg,Households,51373,109,0.21
+2021,Esbjerg,Households,52659,254,0.48
+2022,Esbjerg,Households,53473,654,1.22
+2023,Esbjerg,Households,53353,1350,2.53
+2024,Esbjerg,Households,53501,2768,5.17
+2025,Esbjerg,Households,53877,5133,9.53
+2026,Esbjerg,Households,54759,8227,15.02
+2018,Faaborg-Midtfyn,Households,25053,35,0.14
+2019,Faaborg-Midtfyn,Households,25609,56,0.22
+2020,Faaborg-Midtfyn,Households,26058,84,0.32
+2021,Faaborg-Midtfyn,Households,26701,167,0.63
+2022,Faaborg-Midtfyn,Households,27172,389,1.43
+2023,Faaborg-Midtfyn,Households,27407,665,2.43
+2024,Faaborg-Midtfyn,Households,27658,1176,4.25
+2025,Faaborg-Midtfyn,Households,28123,2178,7.74
+2026,Faaborg-Midtfyn,Households,28543,3591,12.58
+2018,Fanø,Households,1194,2,0.17
+2019,Fanø,Households,1227,2,0.16
+2020,Fanø,Households,1298,6,0.46
+2021,Fanø,Households,1335,11,0.82
+2022,Fanø,Households,1370,17,1.24
+2023,Fanø,Households,1371,29,2.12
+2024,Fanø,Households,1371,54,3.94
+2025,Fanø,Households,1354,90,6.65
+2026,Fanø,Households,1381,148,10.72
+2018,Favrskov,Households,23023,65,0.28
+2019,Favrskov,Households,23510,83,0.35
+2020,Favrskov,Households,23910,134,0.56
+2021,Favrskov,Households,24427,243,0.99
+2022,Favrskov,Households,24882,541,2.17
+2023,Favrskov,Households,25019,999,3.99
+2024,Favrskov,Households,25180,1819,7.22
+2025,Favrskov,Households,25398,3079,12.12
+2026,Favrskov,Households,25977,4803,18.49
+2018,Faxe,Households,17145,29,0.17
+2019,Faxe,Households,17542,36,0.21
+2020,Faxe,Households,17977,64,0.36
+2021,Faxe,Households,18585,144,0.77
+2022,Faxe,Households,19226,366,1.9
+2023,Faxe,Households,19298,667,3.46
+2024,Faxe,Households,19577,1134,5.79
+2025,Faxe,Households,19965,1906,9.55
+2026,Faxe,Households,20519,3005,14.64
+2018,Fredensborg,Households,16781,59,0.35
+2019,Fredensborg,Households,17233,72,0.42
+2020,Fredensborg,Households,17473,138,0.79
+2021,Fredensborg,Households,17845,285,1.6
+2022,Fredensborg,Households,18209,607,3.33
+2023,Fredensborg,Households,18261,971,5.32
+2024,Fredensborg,Households,18606,1557,8.37
+2025,Fredensborg,Households,18763,2360,12.58
+2026,Fredensborg,Households,19094,3529,18.48
+2018,Fredericia,Households,21885,39,0.18
+2019,Fredericia,Households,22473,46,0.2
+2020,Fredericia,Households,22875,81,0.35
+2021,Fredericia,Households,23345,182,0.78
+2022,Fredericia,Households,23822,416,1.75
+2023,Fredericia,Households,23969,769,3.21
+2024,Fredericia,Households,24281,1394,5.74
+2025,Fredericia,Households,24638,2491,10.11
+2026,Fredericia,Households,24966,4017,16.09
+2018,Frederiksberg,Households,23830,108,0.45
+2019,Frederiksberg,Households,24085,110,0.46
+2020,Frederiksberg,Households,24048,179,0.74
+2021,Frederiksberg,Households,24725,352,1.42
+2022,Frederiksberg,Households,25112,684,2.72
+2023,Frederiksberg,Households,24839,1086,4.37
+2024,Frederiksberg,Households,24544,1709,6.96
+2025,Frederiksberg,Households,24307,2439,10.03
+2026,Frederiksberg,Households,24436,3575,14.63
+2018,Frederikshavn,Households,26393,46,0.17
+2019,Frederikshavn,Households,27034,45,0.17
+2020,Frederikshavn,Households,27334,65,0.24
+2021,Frederikshavn,Households,27736,138,0.5
+2022,Frederikshavn,Households,28054,356,1.27
+2023,Frederikshavn,Households,27893,629,2.26
+2024,Frederikshavn,Households,27960,1248,4.46
+2025,Frederikshavn,Households,28066,2454,8.74
+2026,Frederikshavn,Households,28393,4190,14.76
+2018,Frederikssund,Households,20838,51,0.24
+2019,Frederikssund,Households,21412,74,0.35
+2020,Frederikssund,Households,21902,135,0.62
+2021,Frederikssund,Households,22549,280,1.24
+2022,Frederikssund,Households,23142,606,2.62
+2023,Frederikssund,Households,23303,978,4.2
+2024,Frederikssund,Households,23727,1607,6.77
+2025,Frederikssund,Households,24269,2600,10.71
+2026,Frederikssund,Households,24906,4035,16.2
+2018,Furesø,Households,16246,76,0.47
+2019,Furesø,Households,16455,90,0.55
+2020,Furesø,Households,16782,152,0.91
+2021,Furesø,Households,17090,303,1.77
+2022,Furesø,Households,17488,639,3.65
+2023,Furesø,Households,17673,1069,6.05
+2024,Furesø,Households,17869,1686,9.44
+2025,Furesø,Households,17982,2466,13.71
+2026,Furesø,Households,18017,3511,19.49
+2018,Gentofte,Households,25933,298,1.15
+2019,Gentofte,Households,25981,308,1.19
+2020,Gentofte,Households,25940,451,1.74
+2021,Gentofte,Households,26175,802,3.06
+2022,Gentofte,Households,26514,1369,5.16
+2023,Gentofte,Households,26613,1975,7.42
+2024,Gentofte,Households,26644,2815,10.57
+2025,Gentofte,Households,26632,3774,14.17
+2026,Gentofte,Households,26515,4998,18.85
+2018,Gladsaxe,Households,22621,77,0.34
+2019,Gladsaxe,Households,22897,84,0.37
+2020,Gladsaxe,Households,23082,146,0.63
+2021,Gladsaxe,Households,23730,319,1.34
+2022,Gladsaxe,Households,23829,640,2.69
+2023,Gladsaxe,Households,23787,1018,4.28
+2024,Gladsaxe,Households,23940,1711,7.15
+2025,Gladsaxe,Households,23893,2630,11.01
+2026,Gladsaxe,Households,23964,3921,16.36
+2018,Glostrup,Households,7975,18,0.23
+2019,Glostrup,Households,8127,19,0.23
+2020,Glostrup,Households,8377,50,0.6
+2021,Glostrup,Households,8649,88,1.02
+2022,Glostrup,Households,8870,210,2.37
+2023,Glostrup,Households,8833,367,4.15
+2024,Glostrup,Households,8849,563,6.36
+2025,Glostrup,Households,9168,890,9.71
+2026,Glostrup,Households,9310,1404,15.08
+2018,Greve,Households,21091,83,0.39
+2019,Greve,Households,21398,96,0.45
+2020,Greve,Households,21753,154,0.71
+2021,Greve,Households,22176,332,1.5
+2022,Greve,Households,22560,683,3.03
+2023,Greve,Households,22690,1182,5.21
+2024,Greve,Households,23044,2016,8.75
+2025,Greve,Households,23598,3124,13.24
+2026,Greve,Households,23931,4681,19.56
+2018,Gribskov,Households,20560,55,0.27
+2019,Gribskov,Households,21038,63,0.3
+2020,Gribskov,Households,21299,121,0.57
+2021,Gribskov,Households,21849,242,1.11
+2022,Gribskov,Households,22269,501,2.25
+2023,Gribskov,Households,22422,845,3.77
+2024,Gribskov,Households,22800,1388,6.09
+2025,Gribskov,Households,22972,2199,9.57
+2026,Gribskov,Households,23325,3347,14.35
+2018,Guldborgsund,Households,28291,32,0.11
+2019,Guldborgsund,Households,28828,37,0.13
+2020,Guldborgsund,Households,29403,57,0.19
+2021,Guldborgsund,Households,30138,142,0.47
+2022,Guldborgsund,Households,30726,352,1.15
+2023,Guldborgsund,Households,30676,631,2.06
+2024,Guldborgsund,Households,30788,1120,3.64
+2025,Guldborgsund,Households,31057,2090,6.73
+2026,Guldborgsund,Households,31470,3442,10.94
+2018,Haderslev,Households,26514,29,0.11
+2019,Haderslev,Households,26975,38,0.14
+2020,Haderslev,Households,27463,58,0.21
+2021,Haderslev,Households,27974,138,0.49
+2022,Haderslev,Households,28376,405,1.43
+2023,Haderslev,Households,28400,700,2.46
+2024,Haderslev,Households,28712,1290,4.49
+2025,Haderslev,Households,29187,2528,8.66
+2026,Haderslev,Households,29691,4114,13.86
+2018,Halsnæs,Households,14555,13,0.09
+2019,Halsnæs,Households,15042,30,0.2
+2020,Halsnæs,Households,15456,51,0.33
+2021,Halsnæs,Households,15803,141,0.89
+2022,Halsnæs,Households,16050,320,1.99
+2023,Halsnæs,Households,16018,534,3.33
+2024,Halsnæs,Households,16198,891,5.5
+2025,Halsnæs,Households,16523,1482,8.97
+2026,Halsnæs,Households,16942,2325,13.72
+2018,Hedensted,Households,23248,44,0.19
+2019,Hedensted,Households,23730,49,0.21
+2020,Hedensted,Households,24223,69,0.28
+2021,Hedensted,Households,24739,155,0.63
+2022,Hedensted,Households,25310,378,1.49
+2023,Hedensted,Households,25532,736,2.88
+2024,Hedensted,Households,26039,1346,5.17
+2025,Hedensted,Households,26811,2522,9.41
+2026,Hedensted,Households,27621,4123,14.93
+2018,Hele landet,Households,2284815,5464,0.24
+2019,Hele landet,Households,2337351,6596,0.28
+2020,Hele landet,Households,2380131,10929,0.46
+2021,Hele landet,Households,2444164,22990,0.94
+2022,Hele landet,Households,2495645,50929,2.04
+2023,Hele landet,Households,2505390,87981,3.51
+2024,Hele landet,Households,2525272,153223,6.07
+2025,Hele landet,Households,2554903,259791,10.17
+2026,Hele landet,Households,2594291,405129,15.62
+2018,Helsingør,Households,24678,81,0.33
+2019,Helsingør,Households,25336,100,0.39
+2020,Helsingør,Households,25878,157,0.61
+2021,Helsingør,Households,26688,339,1.27
+2022,Helsingør,Households,27288,758,2.78
+2023,Helsingør,Households,27437,1183,4.31
+2024,Helsingør,Households,27867,1910,6.85
+2025,Helsingør,Households,27997,2947,10.53
+2026,Helsingør,Households,28442,4388,15.43
+2018,Herlev,Households,9986,27,0.27
+2019,Herlev,Households,10284,28,0.27
+2020,Herlev,Households,10389,39,0.38
+2021,Herlev,Households,10584,92,0.87
+2022,Herlev,Households,10750,215,2.0
+2023,Herlev,Households,10826,384,3.55
+2024,Herlev,Households,10982,679,6.18
+2025,Herlev,Households,11124,1064,9.56
+2026,Herlev,Households,11321,1714,15.14
+2018,Herning,Households,39412,59,0.15
+2019,Herning,Households,40360,72,0.18
+2020,Herning,Households,41486,144,0.35
+2021,Herning,Households,42593,264,0.62
+2022,Herning,Households,43328,694,1.6
+2023,Herning,Households,43513,1268,2.91
+2024,Herning,Households,43803,2384,5.44
+2025,Herning,Households,44336,4431,9.99
+2026,Herning,Households,45388,7118,15.68
+2018,Hillerød,Households,20933,71,0.34
+2019,Hillerød,Households,21714,98,0.45
+2020,Hillerød,Households,22134,159,0.72
+2021,Hillerød,Households,22708,341,1.5
+2022,Hillerød,Households,23559,669,2.84
+2023,Hillerød,Households,23751,1136,4.78
+2024,Hillerød,Households,23854,1933,8.1
+2025,Hillerød,Households,24144,3061,12.68
+2026,Hillerød,Households,24471,4451,18.19
+2018,Hjørring,Households,29796,46,0.15
+2019,Hjørring,Households,30409,49,0.16
+2020,Hjørring,Households,30869,87,0.28
+2021,Hjørring,Households,31460,144,0.46
+2022,Hjørring,Households,31894,379,1.19
+2023,Hjørring,Households,31976,707,2.21
+2024,Hjørring,Households,32138,1460,4.54
+2025,Hjørring,Households,32491,2837,8.73
+2026,Hjørring,Households,32847,4792,14.59
+2018,Holbæk,Households,32099,49,0.15
+2019,Holbæk,Households,32906,78,0.24
+2020,Holbæk,Households,33543,123,0.37
+2021,Holbæk,Households,34751,306,0.88
+2022,Holbæk,Households,35805,745,2.08
+2023,Holbæk,Households,36041,1281,3.55
+2024,Holbæk,Households,36582,2222,6.07
+2025,Holbæk,Households,37159,3727,10.03
+2026,Holbæk,Households,37998,5954,15.67
+2018,Holstebro,Households,25922,30,0.12
+2019,Holstebro,Households,26627,36,0.14
+2020,Holstebro,Households,27074,57,0.21
+2021,Holstebro,Households,27777,133,0.48
+2022,Holstebro,Households,28274,388,1.37
+2023,Holstebro,Households,28301,764,2.7
+2024,Holstebro,Households,28730,1529,5.32
+2025,Holstebro,Households,29048,3088,10.63
+2026,Holstebro,Households,29499,4960,16.81
+2018,Horsens,Households,38119,67,0.18
+2019,Horsens,Households,39119,82,0.21
+2020,Horsens,Households,40174,135,0.34
+2021,Horsens,Households,41856,286,0.68
+2022,Horsens,Households,43516,704,1.62
+2023,Horsens,Households,44136,1416,3.21
+2024,Horsens,Households,44851,2694,6.01
+2025,Horsens,Households,45753,4943,10.8
+2026,Horsens,Households,46768,7809,16.7
+2018,Hvidovre,Households,17321,55,0.32
+2019,Hvidovre,Households,17531,69,0.39
+2020,Hvidovre,Households,17736,87,0.49
+2021,Hvidovre,Households,18109,170,0.94
+2022,Hvidovre,Households,18300,365,1.99
+2023,Hvidovre,Households,18261,666,3.65
+2024,Hvidovre,Households,18201,1153,6.33
+2025,Hvidovre,Households,18224,1821,9.99
+2026,Hvidovre,Households,18349,2800,15.26
+2018,Høje-Taastrup,Households,18530,41,0.22
+2019,Høje-Taastrup,Households,18898,44,0.23
+2020,Høje-Taastrup,Households,19216,71,0.37
+2021,Høje-Taastrup,Households,20035,166,0.83
+2022,Høje-Taastrup,Households,20713,423,2.04
+2023,Høje-Taastrup,Households,21486,748,3.48
+2024,Høje-Taastrup,Households,21970,1335,6.08
+2025,Høje-Taastrup,Households,22555,2312,10.25
+2026,Høje-Taastrup,Households,23315,3631,15.57
+2018,Hørsholm,Households,10574,74,0.7
+2019,Hørsholm,Households,10604,78,0.74
+2020,Hørsholm,Households,10700,116,1.08
+2021,Hørsholm,Households,10894,250,2.29
+2022,Hørsholm,Households,11004,476,4.33
+2023,Hørsholm,Households,11059,783,7.08
+2024,Hørsholm,Households,11163,1187,10.63
+2025,Hørsholm,Households,11405,1688,14.8
+2026,Hørsholm,Households,11415,2350,20.59
+2018,Ikast-Brande,Households,19165,25,0.13
+2019,Ikast-Brande,Households,19589,29,0.15
+2020,Ikast-Brande,Households,20028,60,0.3
+2021,Ikast-Brande,Households,20600,129,0.63
+2022,Ikast-Brande,Households,20992,325,1.55
+2023,Ikast-Brande,Households,21169,590,2.79
+2024,Ikast-Brande,Households,21423,1132,5.28
+2025,Ikast-Brande,Households,21973,2123,9.66
+2026,Ikast-Brande,Households,22391,3373,15.06
+2018,Ishøj,Households,7640,17,0.22
+2019,Ishøj,Households,7785,17,0.22
+2020,Ishøj,Households,7945,30,0.38
+2021,Ishøj,Households,8295,67,0.81
+2022,Ishøj,Households,8540,155,1.81
+2023,Ishøj,Households,8496,283,3.33
+2024,Ishøj,Households,8519,485,5.69
+2025,Ishøj,Households,8670,794,9.16
+2026,Ishøj,Households,8811,1277,14.49
+2018,Jammerbugt,Households,19023,22,0.12
+2019,Jammerbugt,Households,19391,40,0.21
+2020,Jammerbugt,Households,19719,58,0.29
+2021,Jammerbugt,Households,20093,108,0.54
+2022,Jammerbugt,Households,20511,280,1.37
+2023,Jammerbugt,Households,20716,549,2.65
+2024,Jammerbugt,Households,20775,1024,4.93
+2025,Jammerbugt,Households,20857,1875,8.99
+2026,Jammerbugt,Households,21272,3047,14.32
+2018,Kalundborg,Households,23406,36,0.15
+2019,Kalundborg,Households,23853,41,0.17
+2020,Kalundborg,Households,24232,71,0.29
+2021,Kalundborg,Households,24782,150,0.61
+2022,Kalundborg,Households,25187,368,1.46
+2023,Kalundborg,Households,25261,621,2.46
+2024,Kalundborg,Households,25457,1041,4.09
+2025,Kalundborg,Households,25690,1944,7.57
+2026,Kalundborg,Households,25915,3115,12.02
+2018,Kerteminde,Households,11283,11,0.1
+2019,Kerteminde,Households,11515,16,0.14
+2020,Kerteminde,Households,11745,33,0.28
+2021,Kerteminde,Households,12100,64,0.53
+2022,Kerteminde,Households,12383,177,1.43
+2023,Kerteminde,Households,12381,328,2.65
+2024,Kerteminde,Households,12426,584,4.7
+2025,Kerteminde,Households,12631,1080,8.55
+2026,Kerteminde,Households,12867,1775,13.79
+2018,Kolding,Households,40702,54,0.13
+2019,Kolding,Households,41688,72,0.17
+2020,Kolding,Households,42535,143,0.34
+2021,Kolding,Households,43442,347,0.8
+2022,Kolding,Households,44441,836,1.88
+2023,Kolding,Households,44822,1547,3.45
+2024,Kolding,Households,45278,2807,6.2
+2025,Kolding,Households,45889,4973,10.84
+2026,Kolding,Households,46686,7888,16.9
+2018,København,Households,114762,474,0.41
+2019,København,Households,117449,543,0.46
+2020,København,Households,118974,902,0.76
+2021,København,Households,123959,1872,1.51
+2022,København,Households,127382,3637,2.86
+2023,København,Households,125557,5547,4.42
+2024,København,Households,123786,8521,6.88
+2025,København,Households,123799,12729,10.28
+2026,København,Households,124316,18936,15.23
+2018,Køge,Households,24980,66,0.26
+2019,Køge,Households,25519,85,0.33
+2020,Køge,Households,26162,152,0.58
+2021,Køge,Households,26975,337,1.25
+2022,Køge,Households,27540,767,2.79
+2023,Køge,Households,27721,1256,4.53
+2024,Køge,Households,27841,2001,7.19
+2025,Køge,Households,28193,3318,11.77
+2026,Køge,Households,28534,5110,17.91
+2018,Langeland,Households,5858,8,0.14
+2019,Langeland,Households,5957,9,0.15
+2020,Langeland,Households,6090,13,0.21
+2021,Langeland,Households,6236,28,0.45
+2022,Langeland,Households,6273,53,0.84
+2023,Langeland,Households,6328,89,1.41
+2024,Langeland,Households,6358,149,2.34
+2025,Langeland,Households,6397,276,4.31
+2026,Langeland,Households,6455,508,7.87
+2018,Lejre,Households,13022,52,0.4
+2019,Lejre,Households,13389,67,0.5
+2020,Lejre,Households,13637,108,0.79
+2021,Lejre,Households,14016,214,1.53
+2022,Lejre,Households,14378,462,3.21
+2023,Lejre,Households,14575,758,5.2
+2024,Lejre,Households,14846,1179,7.94
+2025,Lejre,Households,15094,1894,12.55
+2026,Lejre,Households,15518,2860,18.43
+2018,Lemvig,Households,9676,18,0.19
+2019,Lemvig,Households,9862,17,0.17
+2020,Lemvig,Households,9972,28,0.28
+2021,Lemvig,Households,10137,39,0.38
+2022,Lemvig,Households,10162,99,0.97
+2023,Lemvig,Households,10023,166,1.66
+2024,Lemvig,Households,10064,343,3.41
+2025,Lemvig,Households,10113,776,7.67
+2026,Lemvig,Households,10201,1338,13.12
+2018,Lolland,Households,18789,16,0.09
+2019,Lolland,Households,19030,19,0.1
+2020,Lolland,Households,19249,36,0.19
+2021,Lolland,Households,19513,76,0.39
+2022,Lolland,Households,19604,172,0.88
+2023,Lolland,Households,19432,315,1.62
+2024,Lolland,Households,19482,532,2.73
+2025,Lolland,Households,19624,1017,5.18
+2026,Lolland,Households,19686,1773,9.01
+2018,Lyngby-Taarbæk,Households,18618,135,0.73
+2019,Lyngby-Taarbæk,Households,19000,164,0.86
+2020,Lyngby-Taarbæk,Households,19136,248,1.3
+2021,Lyngby-Taarbæk,Households,19523,469,2.4
+2022,Lyngby-Taarbæk,Households,19968,810,4.06
+2023,Lyngby-Taarbæk,Households,20027,1280,6.39
+2024,Lyngby-Taarbæk,Households,19984,2006,10.04
+2025,Lyngby-Taarbæk,Households,19949,2832,14.2
+2026,Lyngby-Taarbæk,Households,20064,3881,19.34
+2018,Læsø,Households,752,2,0.27
+2019,Læsø,Households,767,3,0.39
+2020,Læsø,Households,759,3,0.4
+2021,Læsø,Households,800,5,0.62
+2022,Læsø,Households,829,6,0.72
+2023,Læsø,Households,828,8,0.97
+2024,Læsø,Households,813,18,2.21
+2025,Læsø,Households,840,36,4.29
+2026,Læsø,Households,840,50,5.95
+2018,Mariagerfjord,Households,20502,40,0.2
+2019,Mariagerfjord,Households,20965,53,0.25
+2020,Mariagerfjord,Households,21222,88,0.41
+2021,Mariagerfjord,Households,21601,153,0.71
+2022,Mariagerfjord,Households,21887,351,1.6
+2023,Mariagerfjord,Households,21945,622,2.83
+2024,Mariagerfjord,Households,22042,1160,5.26
+2025,Mariagerfjord,Households,22367,2081,9.3
+2026,Mariagerfjord,Households,22761,3351,14.72
+2018,Middelfart,Households,18390,38,0.21
+2019,Middelfart,Households,19025,49,0.26
+2020,Middelfart,Households,19531,82,0.42
+2021,Middelfart,Households,20089,189,0.94
+2022,Middelfart,Households,20561,467,2.27
+2023,Middelfart,Households,20675,809,3.91
+2024,Middelfart,Households,20849,1346,6.46
+2025,Middelfart,Households,21182,2455,11.59
+2026,Middelfart,Households,21689,3842,17.71
+2018,Morsø,Households,9969,6,0.06
+2019,Morsø,Households,10119,8,0.08
+2020,Morsø,Households,10208,18,0.18
+2021,Morsø,Households,10412,33,0.32
+2022,Morsø,Households,10556,92,0.87
+2023,Morsø,Households,10499,161,1.53
+2024,Morsø,Households,10456,313,2.99
+2025,Morsø,Households,10510,621,5.91
+2026,Morsø,Households,10605,1050,9.9
+2018,Norddjurs,Households,18004,15,0.08
+2019,Norddjurs,Households,18282,20,0.11
+2020,Norddjurs,Households,18530,39,0.21
+2021,Norddjurs,Households,18960,97,0.51
+2022,Norddjurs,Households,19121,230,1.2
+2023,Norddjurs,Households,19131,359,1.88
+2024,Norddjurs,Households,19234,662,3.44
+2025,Norddjurs,Households,19542,1269,6.49
+2026,Norddjurs,Households,19751,2165,10.96
+2018,Nordfyns,Households,14740,14,0.09
+2019,Nordfyns,Households,15205,20,0.13
+2020,Nordfyns,Households,15441,43,0.28
+2021,Nordfyns,Households,15813,88,0.56
+2022,Nordfyns,Households,16121,225,1.4
+2023,Nordfyns,Households,16048,409,2.55
+2024,Nordfyns,Households,16106,766,4.76
+2025,Nordfyns,Households,16165,1357,8.39
+2026,Nordfyns,Households,16338,2144,13.12
+2018,Nyborg,Households,14275,21,0.15
+2019,Nyborg,Households,14690,25,0.17
+2020,Nyborg,Households,14964,45,0.3
+2021,Nyborg,Households,15275,92,0.6
+2022,Nyborg,Households,15594,228,1.46
+2023,Nyborg,Households,15575,420,2.7
+2024,Nyborg,Households,15782,757,4.8
+2025,Nyborg,Households,16075,1409,8.77
+2026,Nyborg,Households,16352,2237,13.68
+2018,Næstved,Households,36454,46,0.13
+2019,Næstved,Households,37275,66,0.18
+2020,Næstved,Households,38154,122,0.32
+2021,Næstved,Households,39380,318,0.81
+2022,Næstved,Households,40397,812,2.01
+2023,Næstved,Households,40646,1396,3.43
+2024,Næstved,Households,41095,2338,5.69
+2025,Næstved,Households,41621,3990,9.59
+2026,Næstved,Households,42353,6239,14.73
+2018,Odder,Households,10471,14,0.13
+2019,Odder,Households,10617,21,0.2
+2020,Odder,Households,10894,42,0.39
+2021,Odder,Households,11268,101,0.9
+2022,Odder,Households,11616,250,2.15
+2023,Odder,Households,11818,439,3.71
+2024,Odder,Households,11998,802,6.68
+2025,Odder,Households,12265,1395,11.37
+2026,Odder,Households,12577,2216,17.62
+2018,Odense,Households,71961,138,0.19
+2019,Odense,Households,73423,157,0.21
+2020,Odense,Households,74933,269,0.36
+2021,Odense,Households,76864,556,0.72
+2022,Odense,Households,78588,1445,1.84
+2023,Odense,Households,78840,2548,3.23
+2024,Odense,Households,79395,4638,5.84
+2025,Odense,Households,80505,8103,10.07
+2026,Odense,Households,81667,12868,15.76
+2018,Odsherred,Households,16480,16,0.1
+2019,Odsherred,Households,16840,23,0.14
+2020,Odsherred,Households,17199,51,0.3
+2021,Odsherred,Households,17533,116,0.66
+2022,Odsherred,Households,17882,296,1.66
+2023,Odsherred,Households,17861,471,2.64
+2024,Odsherred,Households,17778,792,4.45
+2025,Odsherred,Households,17825,1320,7.41
+2026,Odsherred,Households,18109,2153,11.89
+2018,Randers,Households,42462,60,0.14
+2019,Randers,Households,43407,79,0.18
+2020,Randers,Households,44403,130,0.29
+2021,Randers,Households,45591,305,0.67
+2022,Randers,Households,46718,795,1.7
+2023,Randers,Households,46906,1459,3.11
+2024,Randers,Households,47354,2799,5.91
+2025,Randers,Households,48088,4976,10.35
+2026,Randers,Households,48937,7889,16.12
+2018,Rebild,Households,14781,37,0.25
+2019,Rebild,Households,15160,48,0.32
+2020,Rebild,Households,15500,71,0.46
+2021,Rebild,Households,15964,169,1.06
+2022,Rebild,Households,16304,383,2.35
+2023,Rebild,Households,16294,647,3.97
+2024,Rebild,Households,16456,1150,6.99
+2025,Rebild,Households,16721,1976,11.82
+2026,Rebild,Households,17095,3105,18.16
+2018,Ringkøbing-Skjern,Households,27101,34,0.13
+2019,Ringkøbing-Skjern,Households,27756,42,0.15
+2020,Ringkøbing-Skjern,Households,28335,73,0.26
+2021,Ringkøbing-Skjern,Households,28904,127,0.44
+2022,Ringkøbing-Skjern,Households,29433,305,1.04
+2023,Ringkøbing-Skjern,Households,29530,561,1.9
+2024,Ringkøbing-Skjern,Households,29882,1154,3.86
+2025,Ringkøbing-Skjern,Households,29986,2314,7.72
+2026,Ringkøbing-Skjern,Households,30541,3795,12.43
+2018,Ringsted,Households,14661,22,0.15
+2019,Ringsted,Households,15029,31,0.21
+2020,Ringsted,Households,15419,68,0.44
+2021,Ringsted,Households,15901,158,0.99
+2022,Ringsted,Households,16417,360,2.19
+2023,Ringsted,Households,16657,669,4.02
+2024,Ringsted,Households,16784,1051,6.26
+2025,Ringsted,Households,16945,1740,10.27
+2026,Ringsted,Households,17253,2689,15.59
+2018,Roskilde,Households,34549,125,0.36
+2019,Roskilde,Households,35201,163,0.46
+2020,Roskilde,Households,36064,265,0.73
+2021,Roskilde,Households,37253,569,1.53
+2022,Roskilde,Households,38182,1190,3.12
+2023,Roskilde,Households,38424,2010,5.23
+2024,Roskilde,Households,38878,3217,8.27
+2025,Roskilde,Households,39342,4972,12.64
+2026,Roskilde,Households,40228,7549,18.77
+2018,Rudersdal,Households,22943,243,1.06
+2019,Rudersdal,Households,23264,268,1.15
+2020,Rudersdal,Households,23489,397,1.69
+2021,Rudersdal,Households,24069,805,3.34
+2022,Rudersdal,Households,24496,1388,5.67
+2023,Rudersdal,Households,24520,2076,8.47
+2024,Rudersdal,Households,24641,3046,12.36
+2025,Rudersdal,Households,24632,4072,16.53
+2026,Rudersdal,Households,24799,5382,21.7
+2018,Rødovre,Households,12733,32,0.25
+2019,Rødovre,Households,13116,42,0.32
+2020,Rødovre,Households,13512,65,0.48
+2021,Rødovre,Households,14003,147,1.05
+2022,Rødovre,Households,14191,303,2.14
+2023,Rødovre,Households,14373,561,3.9
+2024,Rødovre,Households,14757,911,6.17
+2025,Rødovre,Households,14834,1432,9.65
+2026,Rødovre,Households,15051,2235,14.85
+2018,Samsø,Households,1708,17,1.0
+2019,Samsø,Households,1736,15,0.86
+2020,Samsø,Households,1738,22,1.27
+2021,Samsø,Households,1792,30,1.67
+2022,Samsø,Households,1829,39,2.13
+2023,Samsø,Households,1824,46,2.52
+2024,Samsø,Households,1819,72,3.96
+2025,Samsø,Households,1855,110,5.93
+2026,Samsø,Households,1849,177,9.57
+2018,Silkeborg,Households,42092,84,0.2
+2019,Silkeborg,Households,43568,110,0.25
+2020,Silkeborg,Households,44853,174,0.39
+2021,Silkeborg,Households,46689,403,0.86
+2022,Silkeborg,Households,48218,938,1.95
+2023,Silkeborg,Households,49035,1846,3.76
+2024,Silkeborg,Households,50020,3584,7.17
+2025,Silkeborg,Households,51053,6401,12.54
+2026,Silkeborg,Households,52300,9862,18.86
+2018,Skanderborg,Households,28220,81,0.29
+2019,Skanderborg,Households,29088,99,0.34
+2020,Skanderborg,Households,29774,171,0.57
+2021,Skanderborg,Households,30622,387,1.26
+2022,Skanderborg,Households,31390,885,2.82
+2023,Skanderborg,Households,31729,1640,5.17
+2024,Skanderborg,Households,31839,2968,9.32
+2025,Skanderborg,Households,32398,4953,15.29
+2026,Skanderborg,Households,32907,7399,22.48
+2018,Skive,Households,21880,26,0.12
+2019,Skive,Households,22224,26,0.12
+2020,Skive,Households,22564,43,0.19
+2021,Skive,Households,22952,96,0.42
+2022,Skive,Households,23199,247,1.06
+2023,Skive,Households,23202,410,1.77
+2024,Skive,Households,23236,834,3.59
+2025,Skive,Households,23433,1709,7.29
+2026,Skive,Households,23686,2868,12.11
+2018,Slagelse,Households,32955,48,0.15
+2019,Slagelse,Households,33804,49,0.14
+2020,Slagelse,Households,34578,79,0.23
+2021,Slagelse,Households,35651,232,0.65
+2022,Slagelse,Households,36600,598,1.63
+2023,Slagelse,Households,36705,1022,2.78
+2024,Slagelse,Households,37249,1829,4.91
+2025,Slagelse,Households,38071,3287,8.63
+2026,Slagelse,Households,38856,5278,13.58
+2018,Solrød,Households,9477,37,0.39
+2019,Solrød,Households,9836,49,0.5
+2020,Solrød,Households,10000,78,0.78
+2021,Solrød,Households,10303,179,1.74
+2022,Solrød,Households,10555,368,3.49
+2023,Solrød,Households,10759,640,5.95
+2024,Solrød,Households,10961,1071,9.77
+2025,Solrød,Households,11055,1665,15.06
+2026,Solrød,Households,11247,2458,21.85
+2018,Sorø,Households,13627,14,0.1
+2019,Sorø,Households,13960,20,0.14
+2020,Sorø,Households,14376,46,0.32
+2021,Sorø,Households,14728,104,0.71
+2022,Sorø,Households,14968,263,1.76
+2023,Sorø,Households,15107,469,3.1
+2024,Sorø,Households,15299,784,5.12
+2025,Sorø,Households,15486,1364,8.81
+2026,Sorø,Households,15884,2222,13.99
+2018,Stevns,Households,11087,29,0.26
+2019,Stevns,Households,11428,36,0.32
+2020,Stevns,Households,11648,69,0.59
+2021,Stevns,Households,12053,140,1.16
+2022,Stevns,Households,12360,298,2.41
+2023,Stevns,Households,12389,509,4.11
+2024,Stevns,Households,12523,821,6.56
+2025,Stevns,Households,12708,1327,10.44
+2026,Stevns,Households,13011,2047,15.73
+2018,Struer,Households,9785,20,0.2
+2019,Struer,Households,10020,25,0.25
+2020,Struer,Households,10143,40,0.39
+2021,Struer,Households,10313,67,0.65
+2022,Struer,Households,10488,158,1.51
+2023,Struer,Households,10460,253,2.42
+2024,Struer,Households,10458,464,4.44
+2025,Struer,Households,10460,895,8.56
+2026,Struer,Households,10640,1486,13.97
+2018,Svendborg,Households,25143,58,0.23
+2019,Svendborg,Households,25687,85,0.33
+2020,Svendborg,Households,26261,135,0.51
+2021,Svendborg,Households,27032,266,0.98
+2022,Svendborg,Households,27739,491,1.77
+2023,Svendborg,Households,27815,831,2.99
+2024,Svendborg,Households,28071,1424,5.07
+2025,Svendborg,Households,28503,2459,8.63
+2026,Svendborg,Households,28893,3867,13.38
+2018,Syddjurs,Households,20855,43,0.21
+2019,Syddjurs,Households,21409,47,0.22
+2020,Syddjurs,Households,21896,89,0.41
+2021,Syddjurs,Households,22601,215,0.95
+2022,Syddjurs,Households,23150,497,2.15
+2023,Syddjurs,Households,23362,873,3.74
+2024,Syddjurs,Households,23553,1489,6.32
+2025,Syddjurs,Households,23706,2576,10.87
+2026,Syddjurs,Households,24069,3966,16.48
+2018,Sønderborg,Households,34549,70,0.2
+2019,Sønderborg,Households,35170,68,0.19
+2020,Sønderborg,Households,35746,113,0.32
+2021,Sønderborg,Households,36449,263,0.72
+2022,Sønderborg,Households,36831,610,1.66
+2023,Sønderborg,Households,37029,1040,2.81
+2024,Sønderborg,Households,37268,1875,5.03
+2025,Sønderborg,Households,37734,3308,8.77
+2026,Sønderborg,Households,38206,5226,13.68
+2018,Thisted,Households,20191,27,0.13
+2019,Thisted,Households,20536,33,0.16
+2020,Thisted,Households,20810,48,0.23
+2021,Thisted,Households,21192,97,0.46
+2022,Thisted,Households,21466,243,1.13
+2023,Thisted,Households,21544,475,2.2
+2024,Thisted,Households,21538,870,4.04
+2025,Thisted,Households,21751,1637,7.53
+2026,Thisted,Households,22076,2789,12.63
+2018,Tårnby,Households,14786,43,0.29
+2019,Tårnby,Households,14982,52,0.35
+2020,Tårnby,Households,15046,89,0.59
+2021,Tårnby,Households,15345,166,1.08
+2022,Tårnby,Households,15514,387,2.49
+2023,Tårnby,Households,15484,638,4.12
+2024,Tårnby,Households,15638,1077,6.89
+2025,Tårnby,Households,15651,1674,10.7
+2026,Tårnby,Households,15665,2566,16.38
+2018,Tønder,Households,18426,14,0.08
+2019,Tønder,Households,18852,18,0.1
+2020,Tønder,Households,18980,37,0.19
+2021,Tønder,Households,19241,80,0.42
+2022,Tønder,Households,19327,206,1.07
+2023,Tønder,Households,19385,363,1.87
+2024,Tønder,Households,19445,703,3.62
+2025,Tønder,Households,19601,1375,7.01
+2026,Tønder,Households,19866,2313,11.64
+2018,Vallensbæk,Households,6048,22,0.36
+2019,Vallensbæk,Households,6229,30,0.48
+2020,Vallensbæk,Households,6256,40,0.64
+2021,Vallensbæk,Households,6407,84,1.31
+2022,Vallensbæk,Households,6401,192,3.0
+2023,Vallensbæk,Households,6506,300,4.61
+2024,Vallensbæk,Households,6667,500,7.5
+2025,Vallensbæk,Households,6835,799,11.69
+2026,Vallensbæk,Households,6960,1220,17.53
+2018,Varde,Households,24491,27,0.11
+2019,Varde,Households,25078,32,0.13
+2020,Varde,Households,25562,65,0.25
+2021,Varde,Households,26142,135,0.52
+2022,Varde,Households,26454,309,1.17
+2023,Varde,Households,26470,591,2.23
+2024,Varde,Households,26659,1226,4.6
+2025,Varde,Households,26992,2309,8.55
+2026,Varde,Households,27442,3731,13.6
+2018,Vejen,Households,20931,24,0.11
+2019,Vejen,Households,21401,35,0.16
+2020,Vejen,Households,21817,60,0.28
+2021,Vejen,Households,22245,118,0.53
+2022,Vejen,Households,22530,283,1.26
+2023,Vejen,Households,22559,510,2.26
+2024,Vejen,Households,22847,1020,4.46
+2025,Vejen,Households,23150,1954,8.44
+2026,Vejen,Households,23606,3239,13.72
+2018,Vejle,Households,50949,96,0.19
+2019,Vejle,Households,52469,129,0.25
+2020,Vejle,Households,53673,210,0.39
+2021,Vejle,Households,55495,500,0.9
+2022,Vejle,Households,56943,1164,2.04
+2023,Vejle,Households,57647,2072,3.59
+2024,Vejle,Households,58456,3707,6.34
+2025,Vejle,Households,59625,6565,11.01
+2026,Vejle,Households,60802,10378,17.07
+2018,Vesthimmerlands,Households,17972,24,0.13
+2019,Vesthimmerlands,Households,18384,36,0.2
+2020,Vesthimmerlands,Households,18606,51,0.27
+2021,Vesthimmerlands,Households,18928,109,0.58
+2022,Vesthimmerlands,Households,19171,234,1.22
+2023,Vesthimmerlands,Households,19242,427,2.22
+2024,Vesthimmerlands,Households,19245,792,4.12
+2025,Vesthimmerlands,Households,19485,1479,7.59
+2026,Vesthimmerlands,Households,19694,2415,12.26
+2018,Viborg,Households,44714,80,0.18
+2019,Viborg,Households,45782,103,0.22
+2020,Viborg,Households,46525,157,0.34
+2021,Viborg,Households,47616,314,0.66
+2022,Viborg,Households,48428,784,1.62
+2023,Viborg,Households,48743,1479,3.03
+2024,Viborg,Households,49326,2738,5.55
+2025,Viborg,Households,50228,4961,9.88
+2026,Viborg,Households,51211,8030,15.68
+2018,Vordingborg,Households,21614,38,0.18
+2019,Vordingborg,Households,22027,53,0.24
+2020,Vordingborg,Households,22386,73,0.33
+2021,Vordingborg,Households,22844,154,0.67
+2022,Vordingborg,Households,23206,380,1.64
+2023,Vordingborg,Households,23219,691,2.98
+2024,Vordingborg,Households,23473,1139,4.85
+2025,Vordingborg,Households,23643,1908,8.07
+2026,Vordingborg,Households,24004,3017,12.57
+2018,Ærø,Households,2502,2,0.08
+2019,Ærø,Households,2532,4,0.16
+2020,Ærø,Households,2553,9,0.35
+2021,Ærø,Households,2617,18,0.69
+2022,Ærø,Households,2667,34,1.27
+2023,Ærø,Households,2697,60,2.22
+2024,Ærø,Households,2695,79,2.93
+2025,Ærø,Households,2672,129,4.83
+2026,Ærø,Households,2705,191,7.06
